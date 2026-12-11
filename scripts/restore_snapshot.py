@@ -11,6 +11,7 @@ from pathlib import Path, PurePosixPath
 REPOSITORY = "Sanssssssssssssssss/RagRag-archive"
 TAG = "snapshot-2026-12-12"
 MANIFEST_SHA256 = "a8dd7cbf5301e2acd81b38257365738b215d5d00c0bae63c668feb468dd35c4a"
+CORPUS_URL = "https://sail-moe.oss-cn-hangzhou.aliyuncs.com/open_data/hackathon_chatglm_fintech/alltxt.zip"
 
 
 def sha256(path):
@@ -86,9 +87,12 @@ def main():
     else:
         with tempfile.TemporaryDirectory(prefix="ragrag-release-", dir=destination.parent) as temporary:
             subprocess.run(["gh", "release", "download", TAG, "--repo", REPOSITORY,
-                            "--pattern", "snapshot.json", "--pattern", "alltxt.zip", "--pattern", "*.tar.zst",
+                            "--pattern", "snapshot.json", "--pattern", "*.tar.zst",
                             "--dir", temporary], check=True)
-            result = unpack(destination, Path(temporary))
+            downloads = Path(temporary)
+            subprocess.run(["curl", "--fail", "--location", "--retry", "3", "--output",
+                            str(downloads / "alltxt.zip"), CORPUS_URL], check=True)
+            result = unpack(destination, downloads)
     print(json.dumps(result, ensure_ascii=False), flush=True)
 
 

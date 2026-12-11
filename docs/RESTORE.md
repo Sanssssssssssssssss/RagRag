@@ -1,6 +1,6 @@
 # 恢复 RagRag
 
-公开仓库支持从零运行小样例、下载固定语料并重建报告检索。完整历史快照保存在项目所有者的 GitHub 私有 Release，其中有原始和处理后的数据、历史运行、PDF/OCR 素材、向量索引、付费 embedding 与重排缓存。下载权限与两个入口见 [公开仓库](https://github.com/Sanssssssssssssssss/RagRag) 和 [历史快照](https://github.com/Sanssssssssssssssss/RagRag-archive/releases/tag/snapshot-2026-12-12)。
+公开仓库支持从零运行小样例、下载固定语料并重建报告检索。GitHub 私有 Release 保存历史运行、处理后的数据、PDF/OCR 素材、向量索引、付费 embedding 与重排缓存。约 1.90 GB 的 `alltxt.zip` 由恢复脚本从 FinGLM 上游下载，并比对原始 SHA-256。入口见 [公开仓库](https://github.com/Sanssssssssssssssss/RagRag) 和 [历史快照](https://github.com/Sanssssssssssssssss/RagRag-archive/releases/tag/snapshot-2026-12-12)。
 
 ## 从公开源码重建
 
@@ -23,7 +23,7 @@ CFQA 标签、预处理范围和校验值见 [数据说明](DATA.md)。公开报
 
 ## 恢复完整历史状态
 
-准备 Python 3.13、支持 Zstandard 的 `tar`、Git 和 GitHub CLI。登录对私有快照有读取权限的 GitHub 账号，选择尚不存在的目标目录。解压验证时，下载与恢复文件会同时占用磁盘，建议预留至少 30 GB。
+准备 Python 3.13、支持 Zstandard 的 `tar`、`curl`、Git 和 GitHub CLI。登录对私有快照有读取权限的 GitHub 账号，选择尚不存在的目标目录。解压验证时，下载与恢复文件会同时占用磁盘，建议预留至少 30 GB。
 
 ```powershell
 git clone https://github.com/Sanssssssssssssssss/RagRag.git RagRag-source
@@ -34,7 +34,7 @@ Set-Location ..\RagRag-restored
 .\scripts\bootstrap.ps1
 ```
 
-恢复程序下载固定版本，先用公开源码中的 SHA-256 校验恢复清单，再逐个校验附件和解出的文件。目标目录需要是新路径，恢复结束后再运行测试与检索。对已有下载，传 `--downloads` 指向包含 `snapshot.json` 和所有压缩分卷的目录。恢复的是归档当天的源码和运行结果，GitHub 主仓库的 README 和演示脚本可从公开仓库单独取用。
+恢复程序下载 GitHub 分卷和 FinGLM 原包，先用公开源码中的 SHA-256 校验恢复清单，再逐个校验下载文件和解出的文件。目标目录需要是新路径，恢复结束后再运行测试与检索。手工下载时，将 `snapshot.json`、所有 `.tar.zst` 分卷和 `alltxt.zip` 放在同一目录，然后传 `--downloads`。恢复的是归档当天的源码和运行结果，GitHub 主仓库的 README 和演示脚本可从公开仓库单独取用。
 
 ```powershell
 $env:PYTHONIOENCODING = 'utf-8'

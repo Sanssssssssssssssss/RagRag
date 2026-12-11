@@ -68,4 +68,4 @@ flowchart LR
 
 ## 数据与恢复
 
-公开仓库包含源码、依赖锁、配置样例和研究报告。真实语料来自 [FinGLM](https://github.com/MetaGLM/FinGLM) 和 [CFQA](https://github.com/ygan/CFQA)，按上游版本、校验值与数据说明获取。完整历史实验和付费缓存由项目所有者从 GitHub 私有快照恢复。步骤见 [恢复指南](docs/RESTORE.md)。
+公开仓库包含源码、依赖锁、配置样例和研究报告。真实语料来自 [FinGLM](https://github.com/MetaGLM/FinGLM) 和 [CFQA](https://github.com/ygan/CFQA)，按上游版本与校验值获取。项目所有者可从 GitHub 私有快照取回历史实验和付费缓存，恢复时从 FinGLM 下载年报原包。步骤见 [恢复指南](docs/RESTORE.md)。
