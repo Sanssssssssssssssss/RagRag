@@ -10,6 +10,7 @@ from pathlib import Path, PurePosixPath
 
 REPOSITORY = "Sanssssssssssssssss/RagRag-archive"
 TAG = "snapshot-2026-12-12"
+MANIFEST_SHA256 = "a8dd7cbf5301e2acd81b38257365738b215d5d00c0bae63c668feb468dd35c4a"
 
 
 def sha256(path):
@@ -23,7 +24,10 @@ def verify(path, expected):
 
 
 def unpack(destination, downloads):
-    snapshot = json.loads((downloads / "snapshot.json").read_text(encoding="utf-8"))
+    manifest = downloads / "snapshot.json"
+    if sha256(manifest) != MANIFEST_SHA256:
+        raise ValueError("Recovery manifest differs from the version pinned in this repository")
+    snapshot = json.loads(manifest.read_text(encoding="utf-8"))
     if (snapshot["format"], snapshot["repository"], snapshot["tag"]) != (1, REPOSITORY, TAG):
         raise ValueError("Unexpected recovery manifest")
     assets = {entry["name"]: entry for entry in snapshot["assets"]}
@@ -66,7 +70,7 @@ def unpack(destination, downloads):
     if restored != set(snapshot["files"]):
         raise ValueError("Restored tree differs from the manifest")
     return {"files": len(restored), "bytes": snapshot["inventory_bytes"], "assets": len(assets),
-            "manifest_sha256": sha256(downloads / "snapshot.json"), "destination": str(destination)}
+            "manifest_sha256": MANIFEST_SHA256, "destination": str(destination)}
 
 
 def main():
@@ -82,6 +86,7 @@ def main():
     else:
         with tempfile.TemporaryDirectory(prefix="ragrag-release-", dir=destination.parent) as temporary:
             subprocess.run(["gh", "release", "download", TAG, "--repo", REPOSITORY,
+                            "--pattern", "snapshot.json", "--pattern", "alltxt.zip", "--pattern", "*.tar.zst",
                             "--dir", temporary], check=True)
             result = unpack(destination, Path(temporary))
     print(json.dumps(result, ensure_ascii=False), flush=True)

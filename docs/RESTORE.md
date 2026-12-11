@@ -34,7 +34,7 @@ Set-Location ..\RagRag-restored
 .\scripts\bootstrap.ps1
 ```
 
-恢复程序下载固定版本，校验每个附件的大小与 SHA-256，再按清单解包和逐文件校验。目标目录需要是新路径。对已有下载，传 `--downloads` 指向包含 `snapshot.json` 和所有压缩分卷的目录。恢复的是归档当天的源码和运行结果，GitHub 主仓库的 README 和演示脚本可从公开仓库单独取用。
+恢复程序下载固定版本，先用公开源码中的 SHA-256 校验恢复清单，再逐个校验附件和解出的文件。目标目录需要是新路径，恢复结束后再运行测试与检索。对已有下载，传 `--downloads` 指向包含 `snapshot.json` 和所有压缩分卷的目录。恢复的是归档当天的源码和运行结果，GitHub 主仓库的 README 和演示脚本可从公开仓库单独取用。
 
 ```powershell
 $env:PYTHONIOENCODING = 'utf-8'
