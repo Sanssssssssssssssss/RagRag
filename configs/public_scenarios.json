@@ -1,0 +1,18 @@
+[
+  {"id": "procurement-rail", "question": "中国中铁：2021年年报披露了哪些供应商管理或采购管理措施？请只列出报告明确说明的制度。", "report_id": "601390-2021"},
+  {"id": "procurement-risk", "question": "中国铁建：2021年年报列出的主要经营风险有哪些？相应的应对措施是什么？", "report_id": "601186-2021"},
+  {"id": "contract-construction", "question": "中国建筑：2021年新签合同额是多少？房屋建筑和基础设施业务分别是多少？请保留年报单位。", "report_id": "601668-2021"},
+  {"id": "internal-control", "question": "中国交建：2021年内部控制评价是否存在重大缺陷？请区分财务报告和非财务报告。", "report_id": "601800-2021"},
+  {"id": "research-manufacturing", "question": "中国中车：2021年的研发投入金额和研发投入占营业收入比例是多少？", "report_id": "601766-2021"},
+  {"id": "cashflow-engineering", "question": "中国电建：2021年经营活动现金流量净额较上年变动的原因是什么？", "report_id": "601669-2021"},
+  {"id": "energy-volume", "question": "中国神华：2021年商品煤产量和煤炭销售量分别是多少？请注明单位。", "report_id": "601088-2021"},
+  {"id": "energy-production", "question": "长江电力：2021年总发电量和较上年的变化是什么？", "report_id": "600900-2021"},
+  {"id": "supplier-concentration", "question": "宝钢股份：2021年前五名供应商采购额占年度采购总额的比例是多少？", "report_id": "600019-2021"},
+  {"id": "safety-evidence", "question": "宝钢股份：2021年年报是否披露生产安全事故死亡人数？没有明确数字时请说明未找到，不能推断为零。", "report_id": "600019-2021"},
+  {"id": "historical-name", "question": "晨光文具：2021年研发费用是多少？", "report_id": "603899-2021"},
+  {"id": "source-missing", "question": "000100 2021年营业收入是多少？", "expected_status": "source_unavailable"},
+  {"id": "missing-year", "question": "中国中铁的供应商准入条件是什么？", "expected_status": "explicit_company_and_year_required"},
+  {"id": "missing-company", "question": "2021年研发投入是多少？", "expected_status": "explicit_company_and_year_required"},
+  {"id": "comparison-boundary", "question": "比较中国中铁和中国铁建2021年的营业收入。", "expected_status": "explicit_company_and_year_required"},
+  {"id": "outside-corpus-year", "question": "中国中铁2025年新签合同额是多少？", "expected_status": "explicit_company_and_year_required"}
+]

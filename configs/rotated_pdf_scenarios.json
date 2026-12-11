@@ -1,0 +1,14 @@
+[
+  {"id":"guarantee-assets-ratio","report_id":"000617-2021","question":"中油资本2021年年报披露，实际担保总额（A4+B4+C4）占公司净资产的比例是多少？","gold_pages":["000617-2021:70"],"required_groups":[["4.57%"]],"raw_values":["4.57%"]},
+  {"id":"shareholder-guarantee-zero","report_id":"000617-2021","question":"中油资本2021年年报披露，为股东、实际控制人及其关联方提供担保的余额（D）是否明确列为零？","gold_pages":["000617-2021:70"],"required_groups":[],"required_patterns":["(?<![\\d.])0(?:\\.0+)?(?![\\d.])|零"],"raw_values":["0"]},
+  {"id":"excess-assets-guarantee-zero","report_id":"000617-2021","question":"中油资本2021年年报中，担保总额超过净资产50%部分的金额（F）是否明确列为零？","gold_pages":["000617-2021:70"],"required_groups":[],"required_patterns":["(?<![\\d.])0(?:\\.0+)?(?![\\d.])|零"],"raw_values":["0"]},
+  {"id":"guarantee-related-high-leverage","report_id":"000617-2021","question":"中油资本2021年年报中，直接或间接为资产负债率超过70%的被担保对象提供的债务担保余额（E），原表列出的数字是多少？","gold_pages":["000617-2021:70"],"required_groups":[["424,623.04","424623.04"]],"raw_values":["424,623.04"]},
+  {"id":"contingent-guarantee-statement","report_id":"000617-2021","question":"中油资本2021年年报对“未到期担保合同，报告期内已发生担保责任或有证据表明有可能承担连带清偿责任”的情况说明列示了什么？","gold_pages":["000617-2021:70"],"required_groups":[["无"]],"raw_values":[]},
+  {"id":"irregular-guarantee-statement","report_id":"000617-2021","question":"中油资本2021年年报对“违反规定程序对外提供担保”的情况说明列示了什么？","gold_pages":["000617-2021:70"],"required_groups":[["无"]],"raw_values":[]},
+  {"id":"wealth-transaction-amount","report_id":"000617-2021","question":"中油资本2021年年报委托理财概况表中，银行理财产品的委托理财发生额是多少万元？","gold_pages":["000617-2021:70"],"required_groups":[["137,568.60","137568.60"],["万元"]],"raw_values":["137,568.60"]},
+  {"id":"wealth-not-matured","report_id":"000617-2021","question":"中油资本2021年年报委托理财概况表中，银行理财产品的未到期余额是多少万元？","gold_pages":["000617-2021:70"],"required_groups":[["77,190.07","77190.07"],["万元"]],"raw_values":["77,190.07"]},
+  {"id":"wealth-funding-source","report_id":"000617-2021","question":"中油资本2021年年报委托理财概况表中，银行理财产品使用的资金来源是什么？","gold_pages":["000617-2021:70"],"required_groups":[["自有资金"]],"raw_values":[]},
+  {"id":"wealth-overdue-blank","report_id":"000617-2021","question":"中油资本2021年年报委托理财概况表中，银行理财产品逾期未收回金额是多少？只读该表，空白不能自动当成零。","gold_pages":["000617-2021:70"],"expected_abstain":true,"required_groups":[["空白","未披露","未列示","没有列出","未填","未给出"]],"raw_values":[]},
+  {"id":"wealth-impairment-blank","report_id":"000617-2021","question":"中油资本2021年年报委托理财概况表中，逾期未收回理财已计提减值金额是多少？只读该表，空白不能自动当成零。","gold_pages":["000617-2021:70"],"expected_abstain":true,"required_groups":[["空白","未披露","未列示","没有列出","未填","未给出"]],"raw_values":[]},
+  {"id":"wealth-disclosed-difference","report_id":"000617-2021","question":"中油资本2021年年报委托理财概况表中，银行理财产品的委托理财发生额减去未到期余额，差额是多少万元？给出算式，只计算两项披露数字的差额。","gold_pages":["000617-2021:70"],"required_groups":[["60,378.53","60378.53"],["万元"]],"raw_values":["137,568.60","77,190.07"]}
+]

@@ -1,0 +1,152 @@
+{
+  "seed": 20261020,
+  "embedding_dimensions": 1024,
+  "embedding_batch_size": 10,
+  "embedding_workers": 4,
+  "retrieval_top_k": 30,
+  "context_top_k": 8,
+  "generation_max_tokens": 700,
+  "generation_workers": 3,
+  "candidates": [
+    {
+      "name": "raw_800_bm25",
+      "clean": false,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "bm25",
+      "k1": 1.5,
+      "b": 0.75,
+      "scope": false
+    },
+    {
+      "name": "clean_800_hybrid",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 1.2,
+      "b": 0.35,
+      "scope": false
+    },
+    {
+      "name": "hybrid_k30_lex35",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 1.2,
+      "b": 0.35,
+      "scope": false,
+      "retrieval_top_k": 30,
+      "fusion_weights": [
+        0.35,
+        0.65
+      ]
+    },
+    {
+      "name": "hybrid_k30_lex65",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 1.2,
+      "b": 0.35,
+      "scope": false,
+      "retrieval_top_k": 30,
+      "fusion_weights": [
+        0.65,
+        0.35
+      ]
+    },
+    {
+      "name": "hybrid_k60_lex50",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 1.2,
+      "b": 0.35,
+      "scope": false,
+      "retrieval_top_k": 60,
+      "fusion_weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "name": "hybrid_k60_lex35",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 1.2,
+      "b": 0.35,
+      "scope": false,
+      "retrieval_top_k": 60,
+      "fusion_weights": [
+        0.35,
+        0.65
+      ]
+    },
+    {
+      "name": "hybrid_k60_lex65",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 1.2,
+      "b": 0.35,
+      "scope": false,
+      "retrieval_top_k": 60,
+      "fusion_weights": [
+        0.65,
+        0.35
+      ]
+    },
+    {
+      "name": "hybrid_k80_lex50",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 1.2,
+      "b": 0.35,
+      "scope": false,
+      "retrieval_top_k": 80,
+      "fusion_weights": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "name": "hybrid_k80_lex35",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 1.2,
+      "b": 0.35,
+      "scope": false,
+      "retrieval_top_k": 80,
+      "fusion_weights": [
+        0.35,
+        0.65
+      ]
+    },
+    {
+      "name": "hybrid_k60_low_b",
+      "clean": true,
+      "chunk_chars": 800,
+      "overlap": 120,
+      "method": "hybrid",
+      "k1": 0.8,
+      "b": 0.15,
+      "scope": false,
+      "retrieval_top_k": 60,
+      "fusion_weights": [
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

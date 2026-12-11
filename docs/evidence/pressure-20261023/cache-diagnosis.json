@@ -1,0 +1,82 @@
+[
+  {
+    "scenario": "r1-reports2-w1-cache2",
+    "queries": 256,
+    "load_fraction_of_service": 0.1427242782868765,
+    "cache_hit_median_ms": 27.400099992519245,
+    "cache_miss_median_ms": 1605.6643000047188,
+    "cache_hits": 255
+  },
+  {
+    "scenario": "r1-reports2-w2-cache2",
+    "queries": 256,
+    "load_fraction_of_service": 0.2577787948920592,
+    "cache_hit_median_ms": 25.787249993300065,
+    "cache_miss_median_ms": 1431.7042999900877,
+    "cache_hits": 254
+  },
+  {
+    "scenario": "all3279-w2-cache2",
+    "queries": 2054,
+    "load_fraction_of_service": 0.9623969487296579,
+    "cache_hit_median_ms": 10.379100000136532,
+    "cache_miss_median_ms": 361.81185000168625,
+    "cache_hits": 214
+  },
+  {
+    "scenario": "r1-reports22-w2-cache2",
+    "queries": 512,
+    "load_fraction_of_service": 0.9613985120349833,
+    "cache_hit_median_ms": 12.456050011678599,
+    "cache_miss_median_ms": 473.19819999393076,
+    "cache_hits": 62
+  },
+  {
+    "scenario": "r1-reports8-w1-cache2",
+    "queries": 512,
+    "load_fraction_of_service": 0.9504850679827317,
+    "cache_hit_median_ms": 15.548800001852214,
+    "cache_miss_median_ms": 494.4551000080537,
+    "cache_hits": 167
+  },
+  {
+    "scenario": "r1-reports8-w2-cache2",
+    "queries": 512,
+    "load_fraction_of_service": 0.9521743886106677,
+    "cache_hit_median_ms": 12.61279999744147,
+    "cache_miss_median_ms": 443.6330000171438,
+    "cache_hits": 165
+  },
+  {
+    "scenario": "r1-reports8-w2-cache8",
+    "queries": 512,
+    "load_fraction_of_service": 0.5003531496435888,
+    "cache_hit_median_ms": 11.55194999591913,
+    "cache_miss_median_ms": 436.4692500093952,
+    "cache_hits": 498
+  },
+  {
+    "scenario": "r2-reports8-w2-cache2",
+    "queries": 512,
+    "load_fraction_of_service": 0.9533788563935924,
+    "cache_hit_median_ms": 12.254849993041717,
+    "cache_miss_median_ms": 413.0487499933224,
+    "cache_hits": 150
+  },
+  {
+    "scenario": "r2-reports8-w2-cache8",
+    "queries": 512,
+    "load_fraction_of_service": 0.49300305180194476,
+    "cache_hit_median_ms": 11.3514000113355,
+    "cache_miss_median_ms": 403.9246500178706,
+    "cache_hits": 498
+  },
+  {
+    "scenario": "r1-reports22-w2-cache8",
+    "queries": 512,
+    "load_fraction_of_service": 0.9399842552123897,
+    "cache_hit_median_ms": 12.643499998375773,
+    "cache_miss_median_ms": 390.7053000002634,
+    "cache_hits": 231
+  }
+]

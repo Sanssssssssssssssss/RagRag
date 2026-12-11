@@ -1,0 +1,369 @@
+{
+  "boundary": "Post hoc diagnostic by scheduled arrival cohort, not a replacement of full-window results. Remaining25 cohorts may finish during drain. Five-second split is descriptive, not a predeclared warmup.",
+  "scenarios": [
+    {
+      "scenario": "r1-rate128-w2-cache8",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 640,
+          "outcomes": {
+            "completed": 433,
+            "rejected_queue_full": 207
+          },
+          "late": 0,
+          "memory_misses": 14,
+          "delivered_recall@8": 0.5875
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 3200,
+          "outcomes": {
+            "completed": 3200
+          },
+          "late": 0,
+          "memory_misses": 0,
+          "delivered_recall@8": 0.8765625
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate16-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 80,
+          "outcomes": {
+            "completed": 56,
+            "rejected_queue_full": 22,
+            "expired_in_queue": 2
+          },
+          "late": 6,
+          "memory_misses": 39,
+          "delivered_recall@8": 0.53125
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 400,
+          "outcomes": {
+            "rejected_queue_full": 154,
+            "completed": 238,
+            "expired_in_queue": 8
+          },
+          "late": 47,
+          "memory_misses": 164,
+          "delivered_recall@8": 0.42625
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate16-w2-cache8",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 80,
+          "outcomes": {
+            "completed": 80
+          },
+          "late": 0,
+          "memory_misses": 14,
+          "delivered_recall@8": 0.8625
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 400,
+          "outcomes": {
+            "completed": 400
+          },
+          "late": 0,
+          "memory_misses": 0,
+          "delivered_recall@8": 0.88375
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate2-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 10,
+          "outcomes": {
+            "completed": 10
+          },
+          "late": 0,
+          "memory_misses": 6,
+          "delivered_recall@8": 0.85
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 50,
+          "outcomes": {
+            "completed": 50
+          },
+          "late": 0,
+          "memory_misses": 34,
+          "delivered_recall@8": 0.84
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate256-w2-cache8",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 1280,
+          "outcomes": {
+            "completed": 606,
+            "rejected_queue_full": 674
+          },
+          "late": 0,
+          "memory_misses": 14,
+          "delivered_recall@8": 0.415625
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 6400,
+          "outcomes": {
+            "rejected_queue_full": 1557,
+            "completed": 4843
+          },
+          "late": 0,
+          "memory_misses": 0,
+          "delivered_recall@8": 0.66734375
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate32-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 160,
+          "outcomes": {
+            "completed": 67,
+            "rejected_queue_full": 93
+          },
+          "late": 6,
+          "memory_misses": 45,
+          "delivered_recall@8": 0.3375
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 800,
+          "outcomes": {
+            "rejected_queue_full": 552,
+            "completed": 234,
+            "expired_in_queue": 14
+          },
+          "late": 62,
+          "memory_misses": 160,
+          "delivered_recall@8": 0.190625
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate32-w2-cache8",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 160,
+          "outcomes": {
+            "completed": 144,
+            "rejected_queue_full": 16
+          },
+          "late": 0,
+          "memory_misses": 14,
+          "delivered_recall@8": 0.8
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 800,
+          "outcomes": {
+            "completed": 800
+          },
+          "late": 0,
+          "memory_misses": 0,
+          "delivered_recall@8": 0.879375
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate4-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 20,
+          "outcomes": {
+            "completed": 20
+          },
+          "late": 0,
+          "memory_misses": 12,
+          "delivered_recall@8": 0.775
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 100,
+          "outcomes": {
+            "completed": 100
+          },
+          "late": 0,
+          "memory_misses": 69,
+          "delivered_recall@8": 0.885
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate64-w2-cache8",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 320,
+          "outcomes": {
+            "completed": 234,
+            "rejected_queue_full": 86
+          },
+          "late": 0,
+          "memory_misses": 14,
+          "delivered_recall@8": 0.6390625
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 1600,
+          "outcomes": {
+            "completed": 1600
+          },
+          "late": 0,
+          "memory_misses": 0,
+          "delivered_recall@8": 0.8775
+        }
+      }
+    },
+    {
+      "scenario": "r1-rate8-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 40,
+          "outcomes": {
+            "completed": 40
+          },
+          "late": 0,
+          "memory_misses": 24,
+          "delivered_recall@8": 0.8125
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 200,
+          "outcomes": {
+            "completed": 200
+          },
+          "late": 0,
+          "memory_misses": 139,
+          "delivered_recall@8": 0.9075
+        }
+      }
+    },
+    {
+      "scenario": "r2-rate16-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 80,
+          "outcomes": {
+            "completed": 54,
+            "rejected_queue_full": 23,
+            "expired_in_queue": 3
+          },
+          "late": 9,
+          "memory_misses": 41,
+          "delivered_recall@8": 0.48125
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 400,
+          "outcomes": {
+            "rejected_queue_full": 149,
+            "completed": 244,
+            "expired_in_queue": 7
+          },
+          "late": 51,
+          "memory_misses": 169,
+          "delivered_recall@8": 0.42375
+        }
+      }
+    },
+    {
+      "scenario": "r2-rate2-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 10,
+          "outcomes": {
+            "completed": 10
+          },
+          "late": 0,
+          "memory_misses": 6,
+          "delivered_recall@8": 0.85
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 50,
+          "outcomes": {
+            "completed": 50
+          },
+          "late": 0,
+          "memory_misses": 29,
+          "delivered_recall@8": 0.84
+        }
+      }
+    },
+    {
+      "scenario": "r2-rate32-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 160,
+          "outcomes": {
+            "completed": 74,
+            "rejected_queue_full": 86
+          },
+          "late": 0,
+          "memory_misses": 44,
+          "delivered_recall@8": 0.390625
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 800,
+          "outcomes": {
+            "rejected_queue_full": 553,
+            "completed": 241,
+            "expired_in_queue": 6
+          },
+          "late": 56,
+          "memory_misses": 170,
+          "delivered_recall@8": 0.206875
+        }
+      }
+    },
+    {
+      "scenario": "r2-rate4-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 20,
+          "outcomes": {
+            "completed": 20
+          },
+          "late": 0,
+          "memory_misses": 13,
+          "delivered_recall@8": 0.775
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 100,
+          "outcomes": {
+            "completed": 100
+          },
+          "late": 0,
+          "memory_misses": 66,
+          "delivered_recall@8": 0.885
+        }
+      }
+    },
+    {
+      "scenario": "r2-rate8-w2-cache2",
+      "phases": {
+        "first5_seconds": {
+          "planned_arrivals": 40,
+          "outcomes": {
+            "completed": 40
+          },
+          "late": 0,
+          "memory_misses": 30,
+          "delivered_recall@8": 0.8125
+        },
+        "remaining25_seconds": {
+          "planned_arrivals": 200,
+          "outcomes": {
+            "completed": 200
+          },
+          "late": 0,
+          "memory_misses": 137,
+          "delivered_recall@8": 0.9075
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1777 @@
+{
+  "runs": [
+    {
+      "config": {
+        "name": "r1-rate2-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 2,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 60,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 28,
+          "offered_retrieval_cases": 28,
+          "completed_retrieval_cases": 28,
+          "completed_recall@8": 0.7857142857142857,
+          "offered_reference_recall@8": 0.7857142857142857,
+          "delivered_recall@8": 0.7857142857142857
+        },
+        "colloquial_wrapper": {
+          "offered": 28,
+          "offered_retrieval_cases": 28,
+          "completed_retrieval_cases": 28,
+          "completed_recall@8": 0.8928571428571429,
+          "offered_reference_recall@8": 0.8928571428571429,
+          "delivered_recall@8": 0.8928571428571429
+        },
+        "metric_typo": {
+          "offered": 4,
+          "offered_retrieval_cases": 4,
+          "completed_retrieval_cases": 4,
+          "completed_recall@8": 0.875,
+          "offered_reference_recall@8": 0.875,
+          "delivered_recall@8": 0.875
+        }
+      },
+      "offered": 60,
+      "outcomes": {
+        "completed": 60
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 4.6552893000189215,
+      "measurement_and_drain_seconds": 30.00141219998477,
+      "completion_qps_including_drain": 1.9999058577659374,
+      "completion_qps_in_arrival_window": 2.0,
+      "completed_retrieval_cases": 60,
+      "offered_retrieval_cases": 60,
+      "completed_recall@8": 0.8416666666666667,
+      "completed_hit@8": 0.8833333333333333,
+      "completed_reference_recall@8": 0.8416666666666667,
+      "offered_reference_recall@8": 0.8416666666666667,
+      "offered_reference_hit@8": 0.8833333333333333,
+      "delivered_recall@8": 0.8416666666666667,
+      "delivered_hit@8": 0.8833333333333333,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 60,
+        "p50": 0.6448033500055317,
+        "p95": 1.1357181199913606,
+        "p99": 1.465258940005151
+      },
+      "queue_seconds": {
+        "samples": 60,
+        "p50": 2.54500046139583e-05,
+        "p95": 0.023026629976811434,
+        "p99": 0.29912820099998483
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 60,
+        "p50": 0.0008289000106742606,
+        "p95": 0.013928284999565207,
+        "p99": 0.026545764012844256
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 60,
+        "p50": 0.002897249985835515,
+        "p95": 0.042677805002312746,
+        "p99": 0.30537722799956085
+      },
+      "end_to_end_seconds": {
+        "samples": 60,
+        "p50": 0.6637163999839686,
+        "p95": 1.1548963049892331,
+        "p99": 1.4734789999827624
+      },
+      "generator_lateness_seconds": {
+        "samples": 60,
+        "p50": 0.0012167499808128923,
+        "p95": 0.010638769980869248,
+        "p99": 0.016319757984310842
+      },
+      "memory_cache_hits": 20,
+      "memory_cache_lookups": 60,
+      "peak_sampled_worker_rss_mib": 656.671875,
+      "minimum_sampled_system_available_mib": 3088.63671875,
+      "network_attempts_by_pid": {
+        "57992": 0,
+        "59252": 0
+      },
+      "requests_by_pid": {
+        "57992": 30,
+        "59252": 30
+      },
+      "shutdown_seconds": 2.4495159999933094
+    },
+    {
+      "config": {
+        "name": "r1-rate4-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 4,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 120,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 51,
+          "offered_retrieval_cases": 51,
+          "completed_retrieval_cases": 51,
+          "completed_recall@8": 0.8529411764705882,
+          "offered_reference_recall@8": 0.8529411764705882,
+          "delivered_recall@8": 0.8529411764705882
+        },
+        "colloquial_wrapper": {
+          "offered": 55,
+          "offered_retrieval_cases": 55,
+          "completed_retrieval_cases": 55,
+          "completed_recall@8": 0.8727272727272727,
+          "offered_reference_recall@8": 0.8727272727272727,
+          "delivered_recall@8": 0.8727272727272727
+        },
+        "metric_typo": {
+          "offered": 14,
+          "offered_retrieval_cases": 14,
+          "completed_retrieval_cases": 14,
+          "completed_recall@8": 0.8928571428571429,
+          "offered_reference_recall@8": 0.8928571428571429,
+          "delivered_recall@8": 0.8928571428571429
+        }
+      },
+      "offered": 120,
+      "outcomes": {
+        "completed": 120
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 8.300249400024768,
+      "measurement_and_drain_seconds": 30.1711084000126,
+      "completion_qps_including_drain": 3.9773149335126807,
+      "completion_qps_in_arrival_window": 3.966666666666667,
+      "completed_retrieval_cases": 120,
+      "offered_retrieval_cases": 120,
+      "completed_recall@8": 0.8666666666666667,
+      "completed_hit@8": 0.8916666666666667,
+      "completed_reference_recall@8": 0.8666666666666667,
+      "offered_reference_recall@8": 0.8666666666666667,
+      "offered_reference_hit@8": 0.8916666666666667,
+      "delivered_recall@8": 0.8666666666666667,
+      "delivered_hit@8": 0.8916666666666667,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 120,
+        "p50": 0.24260835000313818,
+        "p95": 0.48249529001041075,
+        "p99": 0.6915669909989813
+      },
+      "queue_seconds": {
+        "samples": 120,
+        "p50": 1.720000000204891e-05,
+        "p95": 3.330001927679404e-05,
+        "p99": 0.1805077979949424
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 120,
+        "p50": 0.0004449499974725768,
+        "p95": 0.0006506200254079885,
+        "p99": 0.00078726399486186
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 120,
+        "p50": 0.0013240500120446086,
+        "p95": 0.002038905015797354,
+        "p99": 0.18139131601346936
+      },
+      "end_to_end_seconds": {
+        "samples": 120,
+        "p50": 0.24570384999969974,
+        "p95": 0.4853384650254156,
+        "p99": 0.6956254860147604
+      },
+      "generator_lateness_seconds": {
+        "samples": 120,
+        "p50": 0.00083790002099704,
+        "p95": 0.0014338450026116333,
+        "p99": 0.0015985510050086306
+      },
+      "memory_cache_hits": 39,
+      "memory_cache_lookups": 120,
+      "peak_sampled_worker_rss_mib": 674.26953125,
+      "minimum_sampled_system_available_mib": 2884.96875,
+      "network_attempts_by_pid": {
+        "43700": 0,
+        "55300": 0
+      },
+      "requests_by_pid": {
+        "43700": 61,
+        "55300": 59
+      },
+      "shutdown_seconds": 1.0331435999833047
+    },
+    {
+      "config": {
+        "name": "r1-rate8-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 8,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 240,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 108,
+          "offered_retrieval_cases": 108,
+          "completed_retrieval_cases": 108,
+          "completed_recall@8": 0.8981481481481481,
+          "offered_reference_recall@8": 0.8981481481481481,
+          "delivered_recall@8": 0.8981481481481481
+        },
+        "colloquial_wrapper": {
+          "offered": 109,
+          "offered_retrieval_cases": 109,
+          "completed_retrieval_cases": 109,
+          "completed_recall@8": 0.8944954128440367,
+          "offered_reference_recall@8": 0.8944954128440367,
+          "delivered_recall@8": 0.8944954128440367
+        },
+        "metric_typo": {
+          "offered": 23,
+          "offered_retrieval_cases": 23,
+          "completed_retrieval_cases": 23,
+          "completed_recall@8": 0.8478260869565217,
+          "offered_reference_recall@8": 0.8478260869565217,
+          "delivered_recall@8": 0.8478260869565217
+        }
+      },
+      "offered": 240,
+      "outcomes": {
+        "completed": 240
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.561448799999198,
+      "measurement_and_drain_seconds": 30.109363299998222,
+      "completion_qps_including_drain": 7.97094238123641,
+      "completion_qps_in_arrival_window": 7.966666666666667,
+      "completed_retrieval_cases": 240,
+      "offered_retrieval_cases": 240,
+      "completed_recall@8": 0.8916666666666667,
+      "completed_hit@8": 0.9125,
+      "completed_reference_recall@8": 0.8916666666666667,
+      "offered_reference_recall@8": 0.8916666666666667,
+      "offered_reference_hit@8": 0.9125,
+      "delivered_recall@8": 0.8916666666666667,
+      "delivered_hit@8": 0.9125,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 240,
+        "p50": 0.2405663500103401,
+        "p95": 0.43658045999181916,
+        "p99": 0.4828125069936504
+      },
+      "queue_seconds": {
+        "samples": 240,
+        "p50": 0.0042556499829515815,
+        "p95": 0.3859228949950193,
+        "p99": 0.45362396801006943
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 240,
+        "p50": 0.0003480000013951212,
+        "p95": 0.0005515999800991267,
+        "p99": 0.0006250349912443196
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 240,
+        "p50": 0.005541549995541573,
+        "p95": 0.3870491749941721,
+        "p99": 0.4550050509927674
+      },
+      "end_to_end_seconds": {
+        "samples": 240,
+        "p50": 0.2603761499922257,
+        "p95": 0.6631603649875615,
+        "p99": 0.7883333689821294
+      },
+      "generator_lateness_seconds": {
+        "samples": 240,
+        "p50": 0.0007865499937906861,
+        "p95": 0.0014752599978237412,
+        "p99": 0.0016600549916620366
+      },
+      "memory_cache_hits": 77,
+      "memory_cache_lookups": 240,
+      "peak_sampled_worker_rss_mib": 723.59765625,
+      "minimum_sampled_system_available_mib": 4098.69140625,
+      "network_attempts_by_pid": {
+        "39152": 0,
+        "59652": 0
+      },
+      "requests_by_pid": {
+        "39152": 120,
+        "59652": 120
+      },
+      "shutdown_seconds": 1.0744761999812908
+    },
+    {
+      "config": {
+        "name": "r1-rate16-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 16,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 480,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 217,
+          "offered_retrieval_cases": 217,
+          "completed_retrieval_cases": 128,
+          "completed_recall@8": 0.8515625,
+          "offered_reference_recall@8": 0.8778801843317973,
+          "delivered_recall@8": 0.39400921658986177
+        },
+        "colloquial_wrapper": {
+          "offered": 216,
+          "offered_retrieval_cases": 216,
+          "completed_retrieval_cases": 139,
+          "completed_recall@8": 0.8992805755395683,
+          "offered_reference_recall@8": 0.8865740740740741,
+          "delivered_recall@8": 0.49537037037037035
+        },
+        "metric_typo": {
+          "offered": 47,
+          "offered_retrieval_cases": 47,
+          "completed_retrieval_cases": 27,
+          "completed_recall@8": 0.8333333333333334,
+          "offered_reference_recall@8": 0.8617021276595744,
+          "delivered_recall@8": 0.43617021276595747
+        }
+      },
+      "offered": 480,
+      "outcomes": {
+        "completed": 294,
+        "rejected_queue_full": 176,
+        "expired_in_queue": 10
+      },
+      "completed_late": 53,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.608721399999922,
+      "measurement_and_drain_seconds": 31.613003400008893,
+      "completion_qps_including_drain": 9.299970530478522,
+      "completion_qps_in_arrival_window": 9.333333333333334,
+      "completed_retrieval_cases": 294,
+      "offered_retrieval_cases": 480,
+      "completed_recall@8": 0.8724489795918368,
+      "completed_hit@8": 0.8979591836734694,
+      "completed_reference_recall@8": 0.8724489795918368,
+      "offered_reference_recall@8": 0.8802083333333334,
+      "offered_reference_hit@8": 0.9020833333333333,
+      "delivered_recall@8": 0.44375,
+      "delivered_hit@8": 0.4583333333333333,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 294,
+        "p50": 0.24613260000478476,
+        "p95": 0.44716852001583896,
+        "p99": 0.5567625999939626
+      },
+      "queue_seconds": {
+        "samples": 294,
+        "p50": 1.5524577000032878,
+        "p95": 1.9220141499870804,
+        "p99": 1.9705278589957742
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 294,
+        "p50": 0.000291300006210804,
+        "p95": 0.0004406800086144357,
+        "p99": 0.0005564889821107499
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 294,
+        "p50": 1.553662650010665,
+        "p95": 1.9227064300124763,
+        "p99": 1.9710225020124925
+      },
+      "end_to_end_seconds": {
+        "samples": 294,
+        "p50": 1.7641257000068435,
+        "p95": 2.1983595250057983,
+        "p99": 2.3744397030057733
+      },
+      "generator_lateness_seconds": {
+        "samples": 480,
+        "p50": 0.0007646500016562641,
+        "p95": 0.0015240850189002229,
+        "p99": 0.0018240290068206363
+      },
+      "memory_cache_hits": 91,
+      "memory_cache_lookups": 294,
+      "peak_sampled_worker_rss_mib": 727.5546875,
+      "minimum_sampled_system_available_mib": 4057.71875,
+      "network_attempts_by_pid": {
+        "61752": 0,
+        "60176": 0
+      },
+      "requests_by_pid": {
+        "61752": 148,
+        "60176": 146
+      },
+      "shutdown_seconds": 1.0486253999988548
+    },
+    {
+      "config": {
+        "name": "r1-rate32-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 32,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 960,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 430,
+          "offered_retrieval_cases": 430,
+          "completed_retrieval_cases": 135,
+          "completed_recall@8": 0.9111111111111111,
+          "offered_reference_recall@8": 0.8872093023255814,
+          "delivered_recall@8": 0.2186046511627907
+        },
+        "colloquial_wrapper": {
+          "offered": 438,
+          "offered_retrieval_cases": 438,
+          "completed_retrieval_cases": 136,
+          "completed_recall@8": 0.8602941176470589,
+          "offered_reference_recall@8": 0.8789954337899544,
+          "delivered_recall@8": 0.21232876712328766
+        },
+        "metric_typo": {
+          "offered": 92,
+          "offered_retrieval_cases": 92,
+          "completed_retrieval_cases": 30,
+          "completed_recall@8": 0.8833333333333333,
+          "offered_reference_recall@8": 0.8532608695652174,
+          "delivered_recall@8": 0.21195652173913043
+        }
+      },
+      "offered": 960,
+      "outcomes": {
+        "completed": 301,
+        "rejected_queue_full": 645,
+        "expired_in_queue": 14
+      },
+      "completed_late": 68,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.600491899996996,
+      "measurement_and_drain_seconds": 31.230221699981485,
+      "completion_qps_including_drain": 9.6381000074738,
+      "completion_qps_in_arrival_window": 9.466666666666667,
+      "completed_retrieval_cases": 301,
+      "offered_retrieval_cases": 960,
+      "completed_recall@8": 0.8853820598006644,
+      "completed_hit@8": 0.9102990033222591,
+      "completed_reference_recall@8": 0.8853820598006644,
+      "offered_reference_recall@8": 0.8802083333333334,
+      "offered_reference_hit@8": 0.9041666666666667,
+      "delivered_recall@8": 0.21510416666666668,
+      "delivered_hit@8": 0.221875,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 301,
+        "p50": 0.24140929998247884,
+        "p95": 0.43589500000234693,
+        "p99": 0.4537852999928873
+      },
+      "queue_seconds": {
+        "samples": 301,
+        "p50": 1.5188306999916676,
+        "p95": 1.9228952999983449,
+        "p99": 1.9806341000075918
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 301,
+        "p50": 0.0002955000090878457,
+        "p95": 0.0004139999800827354,
+        "p99": 0.0006033999961800873
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 301,
+        "p50": 1.5198392999882344,
+        "p95": 1.924711200001184,
+        "p99": 1.9814316999982111
+      },
+      "end_to_end_seconds": {
+        "samples": 301,
+        "p50": 1.694409599993378,
+        "p95": 2.232530899986159,
+        "p99": 2.3476885999843944
+      },
+      "generator_lateness_seconds": {
+        "samples": 960,
+        "p50": 0.0007698999834246933,
+        "p95": 0.0014827349979896099,
+        "p99": 0.0015856119821546593
+      },
+      "memory_cache_hits": 96,
+      "memory_cache_lookups": 301,
+      "peak_sampled_worker_rss_mib": 713.0234375,
+      "minimum_sampled_system_available_mib": 4130.84375,
+      "network_attempts_by_pid": {
+        "53312": 0,
+        "60784": 0
+      },
+      "requests_by_pid": {
+        "53312": 155,
+        "60784": 146
+      },
+      "shutdown_seconds": 1.0304544000246096
+    },
+    {
+      "config": {
+        "name": "r2-rate32-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 32,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 960,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 430,
+          "offered_retrieval_cases": 430,
+          "completed_retrieval_cases": 150,
+          "completed_recall@8": 0.86,
+          "offered_reference_recall@8": 0.8872093023255814,
+          "delivered_recall@8": 0.24186046511627907
+        },
+        "colloquial_wrapper": {
+          "offered": 438,
+          "offered_retrieval_cases": 438,
+          "completed_retrieval_cases": 142,
+          "completed_recall@8": 0.9084507042253521,
+          "offered_reference_recall@8": 0.8789954337899544,
+          "delivered_recall@8": 0.24429223744292236
+        },
+        "metric_typo": {
+          "offered": 92,
+          "offered_retrieval_cases": 92,
+          "completed_retrieval_cases": 23,
+          "completed_recall@8": 0.782608695652174,
+          "offered_reference_recall@8": 0.8532608695652174,
+          "delivered_recall@8": 0.18478260869565216
+        }
+      },
+      "offered": 960,
+      "outcomes": {
+        "completed": 315,
+        "rejected_queue_full": 639,
+        "expired_in_queue": 6
+      },
+      "completed_late": 56,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.5973425999982283,
+      "measurement_and_drain_seconds": 31.95452679999289,
+      "completion_qps_including_drain": 9.857758244133038,
+      "completion_qps_in_arrival_window": 9.9,
+      "completed_retrieval_cases": 315,
+      "offered_retrieval_cases": 960,
+      "completed_recall@8": 0.8761904761904762,
+      "completed_hit@8": 0.9079365079365079,
+      "completed_reference_recall@8": 0.8761904761904762,
+      "offered_reference_recall@8": 0.8802083333333334,
+      "offered_reference_hit@8": 0.9041666666666667,
+      "delivered_recall@8": 0.2375,
+      "delivered_hit@8": 0.24583333333333332,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 315,
+        "p50": 0.24455619999207556,
+        "p95": 0.4234698199928971,
+        "p99": 0.4524724640115165
+      },
+      "queue_seconds": {
+        "samples": 315,
+        "p50": 1.519717999995919,
+        "p95": 1.9234894599823749,
+        "p99": 1.9886799939919728
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 315,
+        "p50": 0.00028559999191202223,
+        "p95": 0.0004179100011242554,
+        "p99": 0.0005748639989178629
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 315,
+        "p50": 1.5206380000163335,
+        "p95": 1.924607840011595,
+        "p99": 1.9898492999962765
+      },
+      "end_to_end_seconds": {
+        "samples": 315,
+        "p50": 1.7295491000113543,
+        "p95": 2.188816520004184,
+        "p99": 2.279425907993573
+      },
+      "generator_lateness_seconds": {
+        "samples": 960,
+        "p50": 0.0007997500069905072,
+        "p95": 0.0015034650088637136,
+        "p99": 0.0016532140035997143
+      },
+      "memory_cache_hits": 101,
+      "memory_cache_lookups": 315,
+      "peak_sampled_worker_rss_mib": 719.57421875,
+      "minimum_sampled_system_available_mib": 4139.4140625,
+      "network_attempts_by_pid": {
+        "55376": 0,
+        "55772": 0
+      },
+      "requests_by_pid": {
+        "55376": 154,
+        "55772": 161
+      },
+      "shutdown_seconds": 1.0856962999969255
+    },
+    {
+      "config": {
+        "name": "r2-rate16-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 16,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 480,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 217,
+          "offered_retrieval_cases": 217,
+          "completed_retrieval_cases": 134,
+          "completed_recall@8": 0.8619402985074627,
+          "offered_reference_recall@8": 0.8778801843317973,
+          "delivered_recall@8": 0.39631336405529954
+        },
+        "colloquial_wrapper": {
+          "offered": 216,
+          "offered_retrieval_cases": 216,
+          "completed_retrieval_cases": 136,
+          "completed_recall@8": 0.8860294117647058,
+          "offered_reference_recall@8": 0.8865740740740741,
+          "delivered_recall@8": 0.45601851851851855
+        },
+        "metric_typo": {
+          "offered": 47,
+          "offered_retrieval_cases": 47,
+          "completed_retrieval_cases": 28,
+          "completed_recall@8": 0.875,
+          "offered_reference_recall@8": 0.8617021276595744,
+          "delivered_recall@8": 0.5
+        }
+      },
+      "offered": 480,
+      "outcomes": {
+        "completed": 298,
+        "rejected_queue_full": 172,
+        "expired_in_queue": 10
+      },
+      "completed_late": 60,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.778354300011415,
+      "measurement_and_drain_seconds": 32.05019879998872,
+      "completion_qps_including_drain": 9.297914245702117,
+      "completion_qps_in_arrival_window": 9.4,
+      "completed_retrieval_cases": 298,
+      "offered_retrieval_cases": 480,
+      "completed_recall@8": 0.8741610738255033,
+      "completed_hit@8": 0.889261744966443,
+      "completed_reference_recall@8": 0.8741610738255033,
+      "offered_reference_recall@8": 0.8802083333333334,
+      "offered_reference_hit@8": 0.9020833333333333,
+      "delivered_recall@8": 0.43333333333333335,
+      "delivered_hit@8": 0.44166666666666665,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 298,
+        "p50": 0.24804360000416636,
+        "p95": 0.4441716249930323,
+        "p99": 0.5642607980105093
+      },
+      "queue_seconds": {
+        "samples": 298,
+        "p50": 1.4942656000057468,
+        "p95": 1.9334099800107651,
+        "p99": 1.967130901008786
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 298,
+        "p50": 0.0002903499989770353,
+        "p95": 0.0004600000058417208,
+        "p99": 0.0005795240041334166
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 298,
+        "p50": 1.4951643499953207,
+        "p95": 1.9342577349874772,
+        "p99": 1.9688400229817489
+      },
+      "end_to_end_seconds": {
+        "samples": 298,
+        "p50": 1.7186994999938179,
+        "p95": 2.1864877099840667,
+        "p99": 2.2944954899814904
+      },
+      "generator_lateness_seconds": {
+        "samples": 480,
+        "p50": 0.0007130499870982021,
+        "p95": 0.0015169299949775448,
+        "p99": 0.0018521809927187856
+      },
+      "memory_cache_hits": 88,
+      "memory_cache_lookups": 298,
+      "peak_sampled_worker_rss_mib": 723.98828125,
+      "minimum_sampled_system_available_mib": 4529.89453125,
+      "network_attempts_by_pid": {
+        "62008": 0,
+        "60736": 0
+      },
+      "requests_by_pid": {
+        "62008": 152,
+        "60736": 146
+      },
+      "shutdown_seconds": 1.0527055999846198
+    },
+    {
+      "config": {
+        "name": "r2-rate8-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 8,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 240,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 108,
+          "offered_retrieval_cases": 108,
+          "completed_retrieval_cases": 108,
+          "completed_recall@8": 0.8981481481481481,
+          "offered_reference_recall@8": 0.8981481481481481,
+          "delivered_recall@8": 0.8981481481481481
+        },
+        "colloquial_wrapper": {
+          "offered": 109,
+          "offered_retrieval_cases": 109,
+          "completed_retrieval_cases": 109,
+          "completed_recall@8": 0.8944954128440367,
+          "offered_reference_recall@8": 0.8944954128440367,
+          "delivered_recall@8": 0.8944954128440367
+        },
+        "metric_typo": {
+          "offered": 23,
+          "offered_retrieval_cases": 23,
+          "completed_retrieval_cases": 23,
+          "completed_recall@8": 0.8478260869565217,
+          "offered_reference_recall@8": 0.8478260869565217,
+          "delivered_recall@8": 0.8478260869565217
+        }
+      },
+      "offered": 240,
+      "outcomes": {
+        "completed": 240
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.735557100008009,
+      "measurement_and_drain_seconds": 30.126047900004778,
+      "completion_qps_including_drain": 7.9665278630842895,
+      "completion_qps_in_arrival_window": 7.933333333333334,
+      "completed_retrieval_cases": 240,
+      "offered_retrieval_cases": 240,
+      "completed_recall@8": 0.8916666666666667,
+      "completed_hit@8": 0.9125,
+      "completed_reference_recall@8": 0.8916666666666667,
+      "offered_reference_recall@8": 0.8916666666666667,
+      "offered_reference_hit@8": 0.9125,
+      "delivered_recall@8": 0.8916666666666667,
+      "delivered_hit@8": 0.9125,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 240,
+        "p50": 0.24655895000614692,
+        "p95": 0.4450946549899527,
+        "p99": 0.5251077680013245
+      },
+      "queue_seconds": {
+        "samples": 240,
+        "p50": 0.06839899999613408,
+        "p95": 0.33056101998372467,
+        "p99": 0.38635215899615977
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 240,
+        "p50": 0.0003087999939452857,
+        "p95": 0.0005496700221556238,
+        "p99": 0.0006375940059660933
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 240,
+        "p50": 0.06923325000389013,
+        "p95": 0.33114715501433234,
+        "p99": 0.38731013000302444
+      },
+      "end_to_end_seconds": {
+        "samples": 240,
+        "p50": 0.32175760000245646,
+        "p95": 0.5939498300023839,
+        "p99": 0.7285713170026421
+      },
+      "generator_lateness_seconds": {
+        "samples": 240,
+        "p50": 0.0007513500022469088,
+        "p95": 0.0015137149996007793,
+        "p99": 0.0015902889892458914
+      },
+      "memory_cache_hits": 73,
+      "memory_cache_lookups": 240,
+      "peak_sampled_worker_rss_mib": 709.85546875,
+      "minimum_sampled_system_available_mib": 4528.6640625,
+      "network_attempts_by_pid": {
+        "56844": 0,
+        "57580": 0
+      },
+      "requests_by_pid": {
+        "56844": 119,
+        "57580": 121
+      },
+      "shutdown_seconds": 1.0609300000069197
+    },
+    {
+      "config": {
+        "name": "r2-rate4-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 4,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 120,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 51,
+          "offered_retrieval_cases": 51,
+          "completed_retrieval_cases": 51,
+          "completed_recall@8": 0.8529411764705882,
+          "offered_reference_recall@8": 0.8529411764705882,
+          "delivered_recall@8": 0.8529411764705882
+        },
+        "colloquial_wrapper": {
+          "offered": 55,
+          "offered_retrieval_cases": 55,
+          "completed_retrieval_cases": 55,
+          "completed_recall@8": 0.8727272727272727,
+          "offered_reference_recall@8": 0.8727272727272727,
+          "delivered_recall@8": 0.8727272727272727
+        },
+        "metric_typo": {
+          "offered": 14,
+          "offered_retrieval_cases": 14,
+          "completed_retrieval_cases": 14,
+          "completed_recall@8": 0.8928571428571429,
+          "offered_reference_recall@8": 0.8928571428571429,
+          "delivered_recall@8": 0.8928571428571429
+        }
+      },
+      "offered": 120,
+      "outcomes": {
+        "completed": 120
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.6710175999905914,
+      "measurement_and_drain_seconds": 30.20328710001195,
+      "completion_qps_including_drain": 3.973077486653846,
+      "completion_qps_in_arrival_window": 3.966666666666667,
+      "completed_retrieval_cases": 120,
+      "offered_retrieval_cases": 120,
+      "completed_recall@8": 0.8666666666666667,
+      "completed_hit@8": 0.8916666666666667,
+      "completed_reference_recall@8": 0.8666666666666667,
+      "offered_reference_recall@8": 0.8666666666666667,
+      "offered_reference_hit@8": 0.8916666666666667,
+      "delivered_recall@8": 0.8666666666666667,
+      "delivered_hit@8": 0.8916666666666667,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 120,
+        "p50": 0.24051314999815077,
+        "p95": 0.4282662900077412,
+        "p99": 0.44926310801092767
+      },
+      "queue_seconds": {
+        "samples": 120,
+        "p50": 1.3900003978051245e-05,
+        "p95": 2.4409982142969965e-05,
+        "p99": 3.3725000394042586e-05
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 120,
+        "p50": 0.00040504999924451113,
+        "p95": 0.0006016900108079426,
+        "p99": 0.0006808179992367515
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 120,
+        "p50": 0.0011857500212499872,
+        "p95": 0.001897600009397138,
+        "p99": 0.0021941410092404115
+      },
+      "end_to_end_seconds": {
+        "samples": 120,
+        "p50": 0.24308885000937153,
+        "p95": 0.43109267000836554,
+        "p99": 0.45167693601950304
+      },
+      "generator_lateness_seconds": {
+        "samples": 120,
+        "p50": 0.0007224000146379694,
+        "p95": 0.001458645013917703,
+        "p99": 0.001509152023063507
+      },
+      "memory_cache_hits": 41,
+      "memory_cache_lookups": 120,
+      "peak_sampled_worker_rss_mib": 686.18359375,
+      "minimum_sampled_system_available_mib": 4590.69140625,
+      "network_attempts_by_pid": {
+        "59304": 0,
+        "31056": 0
+      },
+      "requests_by_pid": {
+        "59304": 60,
+        "31056": 60
+      },
+      "shutdown_seconds": 0.9756296999985352
+    },
+    {
+      "config": {
+        "name": "r2-rate2-w2-cache2",
+        "mode": "open",
+        "workers": 2,
+        "cache": 2,
+        "reports": 8,
+        "rate": 2,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 60,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 28,
+          "offered_retrieval_cases": 28,
+          "completed_retrieval_cases": 28,
+          "completed_recall@8": 0.7857142857142857,
+          "offered_reference_recall@8": 0.7857142857142857,
+          "delivered_recall@8": 0.7857142857142857
+        },
+        "colloquial_wrapper": {
+          "offered": 28,
+          "offered_retrieval_cases": 28,
+          "completed_retrieval_cases": 28,
+          "completed_recall@8": 0.8928571428571429,
+          "offered_reference_recall@8": 0.8928571428571429,
+          "delivered_recall@8": 0.8928571428571429
+        },
+        "metric_typo": {
+          "offered": 4,
+          "offered_retrieval_cases": 4,
+          "completed_retrieval_cases": 4,
+          "completed_recall@8": 0.875,
+          "offered_reference_recall@8": 0.875,
+          "delivered_recall@8": 0.875
+        }
+      },
+      "offered": 60,
+      "outcomes": {
+        "completed": 60
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.713992800010601,
+      "measurement_and_drain_seconds": 30.000309299997753,
+      "completion_qps_including_drain": 1.99997938021274,
+      "completion_qps_in_arrival_window": 2.0,
+      "completed_retrieval_cases": 60,
+      "offered_retrieval_cases": 60,
+      "completed_recall@8": 0.8416666666666667,
+      "completed_hit@8": 0.8833333333333333,
+      "completed_reference_recall@8": 0.8416666666666667,
+      "offered_reference_recall@8": 0.8416666666666667,
+      "offered_reference_hit@8": 0.8833333333333333,
+      "delivered_recall@8": 0.8416666666666667,
+      "delivered_hit@8": 0.8833333333333333,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 60,
+        "p50": 0.23011065000901,
+        "p95": 0.4190730049929698,
+        "p99": 0.46366243899130466
+      },
+      "queue_seconds": {
+        "samples": 60,
+        "p50": 1.854999572969973e-05,
+        "p95": 2.5490018015261735e-05,
+        "p99": 3.33919923286885e-05
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 60,
+        "p50": 0.0004669499903684482,
+        "p95": 0.0006612699973629787,
+        "p99": 0.0007164890013518743
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 60,
+        "p50": 0.0011791999859269708,
+        "p95": 0.001867884985404089,
+        "p99": 0.0020679059918620613
+      },
+      "end_to_end_seconds": {
+        "samples": 60,
+        "p50": 0.2320645999861881,
+        "p95": 0.4208958249830175,
+        "p99": 0.46561243399075436
+      },
+      "generator_lateness_seconds": {
+        "samples": 60,
+        "p50": 0.0006016499828547239,
+        "p95": 0.0013337099881027825,
+        "p99": 0.001630831985385156
+      },
+      "memory_cache_hits": 25,
+      "memory_cache_lookups": 60,
+      "peak_sampled_worker_rss_mib": 685.95703125,
+      "minimum_sampled_system_available_mib": 4603.47265625,
+      "network_attempts_by_pid": {
+        "44884": 0,
+        "56412": 0
+      },
+      "requests_by_pid": {
+        "44884": 30,
+        "56412": 30
+      },
+      "shutdown_seconds": 1.0535949999757577
+    },
+    {
+      "config": {
+        "name": "r1-rate16-w2-cache8",
+        "mode": "open",
+        "workers": 2,
+        "cache": 8,
+        "reports": 8,
+        "rate": 16,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 480,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 217,
+          "offered_retrieval_cases": 217,
+          "completed_retrieval_cases": 217,
+          "completed_recall@8": 0.8778801843317973,
+          "offered_reference_recall@8": 0.8778801843317973,
+          "delivered_recall@8": 0.8778801843317973
+        },
+        "colloquial_wrapper": {
+          "offered": 216,
+          "offered_retrieval_cases": 216,
+          "completed_retrieval_cases": 216,
+          "completed_recall@8": 0.8865740740740741,
+          "offered_reference_recall@8": 0.8865740740740741,
+          "delivered_recall@8": 0.8865740740740741
+        },
+        "metric_typo": {
+          "offered": 47,
+          "offered_retrieval_cases": 47,
+          "completed_retrieval_cases": 47,
+          "completed_recall@8": 0.8617021276595744,
+          "offered_reference_recall@8": 0.8617021276595744,
+          "delivered_recall@8": 0.8617021276595744
+        }
+      },
+      "offered": 480,
+      "outcomes": {
+        "completed": 480
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.515287599992007,
+      "measurement_and_drain_seconds": 30.000994300004095,
+      "completion_qps_including_drain": 15.999469724239589,
+      "completion_qps_in_arrival_window": 16.0,
+      "completed_retrieval_cases": 480,
+      "offered_retrieval_cases": 480,
+      "completed_recall@8": 0.8802083333333334,
+      "completed_hit@8": 0.9020833333333333,
+      "completed_reference_recall@8": 0.8802083333333334,
+      "offered_reference_recall@8": 0.8802083333333334,
+      "offered_reference_hit@8": 0.9020833333333333,
+      "delivered_recall@8": 0.8802083333333334,
+      "delivered_hit@8": 0.9020833333333333,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 480,
+        "p50": 0.009346799983177334,
+        "p95": 0.012216564995469524,
+        "p99": 0.2991847939818398
+      },
+      "queue_seconds": {
+        "samples": 480,
+        "p50": 1.7299986211583018e-05,
+        "p95": 0.01843045500572604,
+        "p99": 0.28269470098573907
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 480,
+        "p50": 0.0004430999979376793,
+        "p95": 0.0006251200131373477,
+        "p99": 0.0007204120003734709
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 480,
+        "p50": 0.0012830000050598755,
+        "p95": 0.01899308999272592,
+        "p99": 0.28388414701126713
+      },
+      "end_to_end_seconds": {
+        "samples": 480,
+        "p50": 0.011983199990936555,
+        "p95": 0.2014442150088142,
+        "p99": 0.458653326993517
+      },
+      "generator_lateness_seconds": {
+        "samples": 480,
+        "p50": 0.0007560999947600067,
+        "p95": 0.0014830550004262476,
+        "p99": 0.001716597008053213
+      },
+      "memory_cache_hits": 466,
+      "memory_cache_lookups": 480,
+      "peak_sampled_worker_rss_mib": 680.33984375,
+      "minimum_sampled_system_available_mib": 4598.69140625,
+      "network_attempts_by_pid": {
+        "21140": 0,
+        "56456": 0
+      },
+      "requests_by_pid": {
+        "21140": 239,
+        "56456": 241
+      },
+      "shutdown_seconds": 1.1223504999943543
+    },
+    {
+      "config": {
+        "name": "r1-rate32-w2-cache8",
+        "mode": "open",
+        "workers": 2,
+        "cache": 8,
+        "reports": 8,
+        "rate": 32,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 960,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 430,
+          "offered_retrieval_cases": 430,
+          "completed_retrieval_cases": 423,
+          "completed_recall@8": 0.8877068557919622,
+          "offered_reference_recall@8": 0.8872093023255814,
+          "delivered_recall@8": 0.8732558139534884
+        },
+        "colloquial_wrapper": {
+          "offered": 438,
+          "offered_retrieval_cases": 438,
+          "completed_retrieval_cases": 430,
+          "completed_recall@8": 0.8802325581395349,
+          "offered_reference_recall@8": 0.8789954337899544,
+          "delivered_recall@8": 0.8641552511415526
+        },
+        "metric_typo": {
+          "offered": 92,
+          "offered_retrieval_cases": 92,
+          "completed_retrieval_cases": 91,
+          "completed_recall@8": 0.8516483516483516,
+          "offered_reference_recall@8": 0.8532608695652174,
+          "delivered_recall@8": 0.842391304347826
+        }
+      },
+      "offered": 960,
+      "outcomes": {
+        "completed": 944,
+        "rejected_queue_full": 16
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 4.102946799976053,
+      "measurement_and_drain_seconds": 30.000953300012043,
+      "completion_qps_including_drain": 31.46566679264892,
+      "completion_qps_in_arrival_window": 31.466666666666665,
+      "completed_retrieval_cases": 944,
+      "offered_retrieval_cases": 960,
+      "completed_recall@8": 0.8808262711864406,
+      "completed_hit@8": 0.9046610169491526,
+      "completed_reference_recall@8": 0.8808262711864406,
+      "offered_reference_recall@8": 0.8802083333333334,
+      "offered_reference_hit@8": 0.9041666666666667,
+      "delivered_recall@8": 0.8661458333333333,
+      "delivered_hit@8": 0.8895833333333333,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 944,
+        "p50": 0.00909630001115147,
+        "p95": 0.011335029985639265,
+        "p99": 0.24056162500317396
+      },
+      "queue_seconds": {
+        "samples": 944,
+        "p50": 1.7300015315413475e-05,
+        "p95": 0.06448927500605209,
+        "p99": 0.753860055997501
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 944,
+        "p50": 0.00043569999979808927,
+        "p95": 0.0006411049922462552,
+        "p99": 0.0007921589954639754
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 944,
+        "p50": 0.0012355500075500458,
+        "p95": 0.06552641001471646,
+        "p99": 0.7549800880058309
+      },
+      "end_to_end_seconds": {
+        "samples": 944,
+        "p50": 0.011691800013068132,
+        "p95": 0.11677534501795754,
+        "p99": 0.8674897230038173
+      },
+      "generator_lateness_seconds": {
+        "samples": 960,
+        "p50": 0.0006952499970793724,
+        "p95": 0.001496955016045831,
+        "p99": 0.001651590008405037
+      },
+      "memory_cache_hits": 930,
+      "memory_cache_lookups": 944,
+      "peak_sampled_worker_rss_mib": 679.8046875,
+      "minimum_sampled_system_available_mib": 3284.89453125,
+      "network_attempts_by_pid": {
+        "58360": 0,
+        "59508": 0
+      },
+      "requests_by_pid": {
+        "58360": 473,
+        "59508": 471
+      },
+      "shutdown_seconds": 1.1428619000071194
+    },
+    {
+      "config": {
+        "name": "r1-rate64-w2-cache8",
+        "mode": "open",
+        "workers": 2,
+        "cache": 8,
+        "reports": 8,
+        "rate": 64,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 1920,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 867,
+          "offered_retrieval_cases": 867,
+          "completed_retrieval_cases": 830,
+          "completed_recall@8": 0.8837349397590362,
+          "offered_reference_recall@8": 0.8823529411764706,
+          "delivered_recall@8": 0.8460207612456747
+        },
+        "colloquial_wrapper": {
+          "offered": 864,
+          "offered_retrieval_cases": 864,
+          "completed_retrieval_cases": 826,
+          "completed_recall@8": 0.87590799031477,
+          "offered_reference_recall@8": 0.8767361111111112,
+          "delivered_recall@8": 0.8373842592592593
+        },
+        "metric_typo": {
+          "offered": 189,
+          "offered_retrieval_cases": 189,
+          "completed_retrieval_cases": 178,
+          "completed_recall@8": 0.851123595505618,
+          "offered_reference_recall@8": 0.8544973544973545,
+          "delivered_recall@8": 0.8015873015873016
+        }
+      },
+      "offered": 1920,
+      "outcomes": {
+        "completed": 1834,
+        "rejected_queue_full": 86
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.7691456000029575,
+      "measurement_and_drain_seconds": 30.001454899989767,
+      "completion_qps_including_drain": 61.13036871423944,
+      "completion_qps_in_arrival_window": 61.13333333333333,
+      "completed_retrieval_cases": 1834,
+      "offered_retrieval_cases": 1920,
+      "completed_recall@8": 0.8770447110141767,
+      "completed_hit@8": 0.9007633587786259,
+      "completed_reference_recall@8": 0.8770447110141767,
+      "offered_reference_recall@8": 0.8770833333333333,
+      "offered_reference_hit@8": 0.9005208333333333,
+      "delivered_recall@8": 0.8377604166666667,
+      "delivered_hit@8": 0.8604166666666667,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 1834,
+        "p50": 0.008917899991502054,
+        "p95": 0.010336344999086576,
+        "p99": 0.011547074996342435
+      },
+      "queue_seconds": {
+        "samples": 1834,
+        "p50": 1.5400000847876072e-05,
+        "p95": 3.17700090818107e-05,
+        "p99": 0.7458425880066356
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 1834,
+        "p50": 0.00035489999572746456,
+        "p95": 0.0005189900126424617,
+        "p99": 0.000660439003549982
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 1834,
+        "p50": 0.0011808999843196943,
+        "p95": 0.0020815099967876442,
+        "p99": 0.74737971998693
+      },
+      "end_to_end_seconds": {
+        "samples": 1834,
+        "p50": 0.011457149987109005,
+        "p95": 0.013674704990989994,
+        "p99": 0.8935530480006131
+      },
+      "generator_lateness_seconds": {
+        "samples": 1920,
+        "p50": 0.0007763499888824299,
+        "p95": 0.001509504998102784,
+        "p99": 0.0017254649946698915
+      },
+      "memory_cache_hits": 1820,
+      "memory_cache_lookups": 1834,
+      "peak_sampled_worker_rss_mib": 680.49609375,
+      "minimum_sampled_system_available_mib": 4134.8828125,
+      "network_attempts_by_pid": {
+        "36012": 0,
+        "55660": 0
+      },
+      "requests_by_pid": {
+        "36012": 921,
+        "55660": 913
+      },
+      "shutdown_seconds": 1.183511199982604
+    },
+    {
+      "config": {
+        "name": "r1-rate128-w2-cache8",
+        "mode": "open",
+        "workers": 2,
+        "cache": 8,
+        "reports": 8,
+        "rate": 128,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 3840,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 1728,
+          "offered_retrieval_cases": 1728,
+          "completed_retrieval_cases": 1637,
+          "completed_recall@8": 0.8817959682345754,
+          "offered_reference_recall@8": 0.8831018518518519,
+          "delivered_recall@8": 0.8353587962962963
+        },
+        "colloquial_wrapper": {
+          "offered": 1729,
+          "offered_retrieval_cases": 1729,
+          "completed_retrieval_cases": 1635,
+          "completed_recall@8": 0.8749235474006116,
+          "offered_reference_recall@8": 0.8756506651243493,
+          "delivered_recall@8": 0.8273568536726431
+        },
+        "metric_typo": {
+          "offered": 383,
+          "offered_retrieval_cases": 383,
+          "completed_retrieval_cases": 361,
+          "completed_recall@8": 0.850415512465374,
+          "offered_reference_recall@8": 0.8511749347258486,
+          "delivered_recall@8": 0.8015665796344648
+        }
+      },
+      "offered": 3840,
+      "outcomes": {
+        "completed": 3633,
+        "rejected_queue_full": 207
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.598636800015811,
+      "measurement_and_drain_seconds": 30.005673500010744,
+      "completion_qps_including_drain": 121.07710230195963,
+      "completion_qps_in_arrival_window": 121.06666666666666,
+      "completed_retrieval_cases": 3633,
+      "offered_retrieval_cases": 3840,
+      "completed_recall@8": 0.8755849160473438,
+      "completed_hit@8": 0.8992568125516103,
+      "completed_reference_recall@8": 0.8755849160473438,
+      "offered_reference_recall@8": 0.8765625,
+      "offered_reference_hit@8": 0.9,
+      "delivered_recall@8": 0.8283854166666667,
+      "delivered_hit@8": 0.85078125,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 3633,
+        "p50": 0.008609100012108684,
+        "p95": 0.010837380005978043,
+        "p99": 0.01635649200878101
+      },
+      "queue_seconds": {
+        "samples": 3633,
+        "p50": 1.3199984095990658e-05,
+        "p95": 0.044098040001699604,
+        "p99": 0.3078844360099174
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 3633,
+        "p50": 0.0003225000109523535,
+        "p95": 0.000507160008419305,
+        "p99": 0.0006306159996893255
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 3633,
+        "p50": 0.0011697000009007752,
+        "p95": 0.04547911999979973,
+        "p99": 0.30893918400630344
+      },
+      "end_to_end_seconds": {
+        "samples": 3633,
+        "p50": 0.01097860001027584,
+        "p95": 0.06045437999418935,
+        "p99": 0.3805876239866344
+      },
+      "generator_lateness_seconds": {
+        "samples": 3840,
+        "p50": 0.0007577000069431961,
+        "p95": 0.0015257350052706896,
+        "p99": 0.0017336129987961617
+      },
+      "memory_cache_hits": 3619,
+      "memory_cache_lookups": 3633,
+      "peak_sampled_worker_rss_mib": 679.37890625,
+      "minimum_sampled_system_available_mib": 3621.4921875,
+      "network_attempts_by_pid": {
+        "55748": 0,
+        "59756": 0
+      },
+      "requests_by_pid": {
+        "55748": 1820,
+        "59756": 1813
+      },
+      "shutdown_seconds": 1.1275120000063907
+    },
+    {
+      "config": {
+        "name": "r1-rate256-w2-cache8",
+        "mode": "open",
+        "workers": 2,
+        "cache": 8,
+        "reports": 8,
+        "rate": 256,
+        "duration": 30,
+        "queue": 16,
+        "deadline": 2
+      },
+      "status": "complete",
+      "planned_requests": 7680,
+      "inventory_valid": true,
+      "quality_by_kind": {
+        "baseline": {
+          "offered": 3459,
+          "offered_retrieval_cases": 3459,
+          "completed_retrieval_cases": 2490,
+          "completed_recall@8": 0.8887550200803213,
+          "offered_reference_recall@8": 0.8829141370338248,
+          "delivered_recall@8": 0.6397802833188783
+        },
+        "colloquial_wrapper": {
+          "offered": 3459,
+          "offered_retrieval_cases": 3459,
+          "completed_retrieval_cases": 2438,
+          "completed_recall@8": 0.8781788351107465,
+          "offered_reference_recall@8": 0.8766984677652501,
+          "delivered_recall@8": 0.6189650187915583
+        },
+        "metric_typo": {
+          "offered": 762,
+          "offered_retrieval_cases": 762,
+          "completed_retrieval_cases": 521,
+          "completed_recall@8": 0.8618042226487524,
+          "offered_reference_recall@8": 0.8523622047244095,
+          "delivered_recall@8": 0.589238845144357
+        }
+      },
+      "offered": 7680,
+      "outcomes": {
+        "completed": 5449,
+        "rejected_queue_full": 2231
+      },
+      "completed_late": 0,
+      "errors": 0,
+      "wrong_reports": 0,
+      "ranking_mismatches": 0,
+      "scope_mismatches": 0,
+      "recall_declines": 0,
+      "incorrect_clarifications": 0,
+      "startup_wall_seconds": 3.6400866999756545,
+      "measurement_and_drain_seconds": 30.09692989999894,
+      "completion_qps_including_drain": 181.04836666414243,
+      "completion_qps_in_arrival_window": 181.06666666666666,
+      "completed_retrieval_cases": 5449,
+      "offered_retrieval_cases": 7680,
+      "completed_recall@8": 0.8814461369058543,
+      "completed_hit@8": 0.9047531657184804,
+      "completed_reference_recall@8": 0.8814461369058543,
+      "offered_reference_recall@8": 0.8770833333333333,
+      "offered_reference_hit@8": 0.9005208333333333,
+      "delivered_recall@8": 0.625390625,
+      "delivered_hit@8": 0.6419270833333334,
+      "offered_clarify_cases": 0,
+      "delivered_correct_clarification_rate": null,
+      "service_seconds": {
+        "samples": 5449,
+        "p50": 0.008528500009560958,
+        "p95": 0.009957360004773362,
+        "p99": 0.012723576007410736
+      },
+      "queue_seconds": {
+        "samples": 5449,
+        "p50": 0.07935640000505373,
+        "p95": 0.09373552001197821,
+        "p99": 0.16334986400092016
+      },
+      "dispatch_to_worker_seconds": {
+        "samples": 5449,
+        "p50": 0.00027119999867863953,
+        "p95": 0.00047176001244224574,
+        "p99": 0.0006020520010497421
+      },
+      "scheduled_to_worker_seconds": {
+        "samples": 5449,
+        "p50": 0.0804620000126306,
+        "p95": 0.09495641001849432,
+        "p99": 0.16417239401023823
+      },
+      "end_to_end_seconds": {
+        "samples": 5449,
+        "p50": 0.0901816000114195,
+        "p95": 0.10639566000900227,
+        "p99": 0.17875269202399016
+      },
+      "generator_lateness_seconds": {
+        "samples": 7680,
+        "p50": 0.0007835500000510365,
+        "p95": 0.0015460150141734627,
+        "p99": 0.0017855510045774283
+      },
+      "memory_cache_hits": 5435,
+      "memory_cache_lookups": 5449,
+      "peak_sampled_worker_rss_mib": 679.8984375,
+      "minimum_sampled_system_available_mib": 4170.515625,
+      "network_attempts_by_pid": {
+        "49912": 0,
+        "60648": 0
+      },
+      "requests_by_pid": {
+        "49912": 2715,
+        "60648": 2734
+      },
+      "shutdown_seconds": 1.153812900010962
+    }
+  ],
+  "planned_runs": 15,
+  "planned_requests": 18600,
+  "offered_requests": 18600,
+  "api_usage_sha256": "75bce698242253a8bf55eda4ed14a1fdc7f9645de4c8541eaf2f9437d290abef",
+  "api_usage_unchanged": true,
+  "reference_unchanged": true
+}

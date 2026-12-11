@@ -1,0 +1,212 @@
+{
+  "config": {
+    "mode": "closed",
+    "cache": 2,
+    "deadline": 2,
+    "name": "all3279-w2-cache2",
+    "workers": 2,
+    "reports": 22,
+    "requests": 3279,
+    "mix": "all"
+  },
+  "status": "complete",
+  "planned_requests": 3279,
+  "inventory_valid": true,
+  "quality_by_kind": {
+    "baseline": {
+      "offered": 242,
+      "offered_retrieval_cases": 242,
+      "completed_retrieval_cases": 242,
+      "completed_recall@8": 0.8243801652892562,
+      "offered_reference_recall@8": 0.8243801652892562,
+      "delivered_recall@8": 0.8243801652892562
+    },
+    "colloquial_wrapper": {
+      "offered": 242,
+      "offered_retrieval_cases": 242,
+      "completed_retrieval_cases": 242,
+      "completed_recall@8": 0.8106060606060606,
+      "offered_reference_recall@8": 0.8106060606060606,
+      "delivered_recall@8": 0.8106060606060606
+    },
+    "company_spaces": {
+      "offered": 242,
+      "offered_retrieval_cases": 242,
+      "completed_retrieval_cases": 242,
+      "completed_recall@8": 0.8243801652892562,
+      "offered_reference_recall@8": 0.8243801652892562,
+      "delivered_recall@8": 0.8243801652892562
+    },
+    "company_typo": {
+      "offered": 242,
+      "offered_retrieval_cases": 242,
+      "completed_retrieval_cases": 242,
+      "completed_recall@8": 0.0,
+      "offered_reference_recall@8": 0.0,
+      "delivered_recall@8": 0.0
+    },
+    "fullwidth_ascii": {
+      "offered": 242,
+      "offered_retrieval_cases": 242,
+      "completed_retrieval_cases": 242,
+      "completed_recall@8": 0.8243801652892562,
+      "offered_reference_recall@8": 0.8243801652892562,
+      "delivered_recall@8": 0.8243801652892562
+    },
+    "irrelevant_template": {
+      "offered": 242,
+      "offered_retrieval_cases": 242,
+      "completed_retrieval_cases": 242,
+      "completed_recall@8": 0.8243801652892562,
+      "offered_reference_recall@8": 0.8243801652892562,
+      "delivered_recall@8": 0.8243801652892562
+    },
+    "metric_colloquial": {
+      "offered": 41,
+      "offered_retrieval_cases": 41,
+      "completed_retrieval_cases": 41,
+      "completed_recall@8": 0.7926829268292683,
+      "offered_reference_recall@8": 0.7926829268292683,
+      "delivered_recall@8": 0.7926829268292683
+    },
+    "metric_typo": {
+      "offered": 92,
+      "offered_retrieval_cases": 92,
+      "completed_retrieval_cases": 92,
+      "completed_recall@8": 0.7916666666666666,
+      "offered_reference_recall@8": 0.7916666666666666,
+      "delivered_recall@8": 0.7916666666666666
+    },
+    "missing_company": {
+      "offered": 242,
+      "offered_retrieval_cases": 0,
+      "completed_retrieval_cases": 0,
+      "completed_recall@8": null,
+      "offered_reference_recall@8": null,
+      "delivered_recall@8": null
+    },
+    "missing_year": {
+      "offered": 242,
+      "offered_retrieval_cases": 0,
+      "completed_retrieval_cases": 0,
+      "completed_recall@8": null,
+      "offered_reference_recall@8": null,
+      "delivered_recall@8": null
+    },
+    "original_without_prefix": {
+      "offered": 242,
+      "offered_retrieval_cases": 227,
+      "completed_retrieval_cases": 227,
+      "completed_recall@8": 0.8325991189427313,
+      "offered_reference_recall@8": 0.8325991189427313,
+      "delivered_recall@8": 0.8325991189427313
+    },
+    "stock_code": {
+      "offered": 242,
+      "offered_retrieval_cases": 242,
+      "completed_retrieval_cases": 242,
+      "completed_recall@8": 0.8243801652892562,
+      "offered_reference_recall@8": 0.8243801652892562,
+      "delivered_recall@8": 0.8243801652892562
+    },
+    "two_companies": {
+      "offered": 242,
+      "offered_retrieval_cases": 0,
+      "completed_retrieval_cases": 0,
+      "completed_recall@8": null,
+      "offered_reference_recall@8": null,
+      "delivered_recall@8": null
+    },
+    "two_report_years": {
+      "offered": 242,
+      "offered_retrieval_cases": 0,
+      "completed_retrieval_cases": 0,
+      "completed_recall@8": null,
+      "offered_reference_recall@8": null,
+      "delivered_recall@8": null
+    },
+    "zero_width_company": {
+      "offered": 242,
+      "offered_retrieval_cases": 242,
+      "completed_retrieval_cases": 242,
+      "completed_recall@8": 0.8243801652892562,
+      "offered_reference_recall@8": 0.8243801652892562,
+      "delivered_recall@8": 0.8243801652892562
+    }
+  },
+  "offered": 3279,
+  "outcomes": {
+    "completed": 3279
+  },
+  "completed_late": 0,
+  "errors": 0,
+  "wrong_reports": 0,
+  "ranking_mismatches": 0,
+  "scope_mismatches": 0,
+  "recall_declines": 0,
+  "incorrect_clarifications": 0,
+  "startup_wall_seconds": 5.921388499991735,
+  "measurement_and_drain_seconds": 353.9549249999982,
+  "completion_qps_including_drain": 9.263891440414389,
+  "completion_qps_in_arrival_window": null,
+  "completed_retrieval_cases": 2296,
+  "offered_retrieval_cases": 2296,
+  "completed_recall@8": 0.7349738675958188,
+  "completed_hit@8": 0.7796167247386759,
+  "completed_reference_recall@8": 0.7349738675958188,
+  "offered_reference_recall@8": 0.7349738675958188,
+  "offered_reference_hit@8": 0.7796167247386759,
+  "delivered_recall@8": 0.7349738675958188,
+  "delivered_hit@8": 0.7796167247386759,
+  "offered_clarify_cases": 983,
+  "delivered_correct_clarification_rate": 1.0,
+  "service_seconds": {
+    "samples": 3279,
+    "p50": 0.2676727999933064,
+    "p95": 0.5318062700127482,
+    "p99": 0.6779242159985001
+  },
+  "queue_seconds": {
+    "samples": 3279,
+    "p50": 9.90001717582345e-06,
+    "p95": 1.4300021575763822e-05,
+    "p99": 1.9488002872094432e-05
+  },
+  "dispatch_to_worker_seconds": {
+    "samples": 3279,
+    "p50": 0.00037200000951997936,
+    "p95": 0.0005271099973469973,
+    "p99": 0.0006204500031890343
+  },
+  "scheduled_to_worker_seconds": {
+    "samples": 3279,
+    "p50": 0.00038240000139921904,
+    "p95": 0.0005397200060542673,
+    "p99": 0.0006374539935495703
+  },
+  "end_to_end_seconds": {
+    "samples": 3279,
+    "p50": 0.26903259998653084,
+    "p95": 0.5340139500243821,
+    "p99": 0.6798982479848193
+  },
+  "generator_lateness_seconds": {
+    "samples": 3279,
+    "p50": 0.0,
+    "p95": 0.0,
+    "p99": 0.0
+  },
+  "memory_cache_hits": 214,
+  "memory_cache_lookups": 2054,
+  "peak_sampled_worker_rss_mib": 724.18359375,
+  "minimum_sampled_system_available_mib": 3027.765625,
+  "network_attempts_by_pid": {
+    "27900": 0,
+    "16304": 0
+  },
+  "requests_by_pid": {
+    "27900": 1610,
+    "16304": 1669
+  },
+  "shutdown_seconds": 1.1216026999754831
+}

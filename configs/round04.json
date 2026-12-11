@@ -1,0 +1,27 @@
+{
+  "benchmark": "advanced-v1",
+  "dataset": "cfqa-v2",
+  "embedding_dimensions": 1024,
+  "embedding_batch_size": 10,
+  "embedding_workers": 4,
+  "retrieval_top_k": 60,
+  "context_top_k": 8,
+  "generation_max_tokens": 4096,
+  "generation_workers": 4,
+  "rerank_workers": 4,
+  "candidates": [
+    {"name": "raw_bm25", "stage": "simple", "clean": false, "chunk_chars": 800, "overlap": 120, "method": "bm25", "k1": 1.5, "b": 0.75, "scope": false},
+    {"name": "old_hybrid", "stage": "simple", "clean": true, "chunk_chars": 800, "overlap": 120, "method": "hybrid", "k1": 1.2, "b": 0.35, "scope": false, "retrieval_top_k": 60, "fusion_weights": [0.65, 0.35]},
+    {"name": "scoped_hybrid", "stage": "simple", "clean": true, "chunk_chars": 800, "overlap": 120, "method": "hybrid", "k1": 1.2, "b": 0.35, "scope": true, "retrieval_top_k": 60, "fusion_weights": [0.65, 0.35]},
+    {"name": "rerank_blend50", "stage": "advanced", "pool_size": 48, "rerank": true, "rewrite": false, "blend": 0.5},
+    {"name": "rerank_blend65", "stage": "advanced", "pool_size": 48, "rerank": true, "rewrite": false, "blend": 0.65},
+    {"name": "rerank_blend70", "stage": "advanced", "pool_size": 48, "rerank": true, "rewrite": false, "blend": 0.7},
+    {"name": "rewrite_blend45", "stage": "advanced", "pool_size": 48, "rerank": true, "rewrite": true, "blend": 0.45},
+    {"name": "rewrite_blend70", "stage": "advanced", "pool_size": 48, "rerank": true, "rewrite": true, "blend": 0.7},
+    {"name": "pool80_blend50", "stage": "advanced", "pool_size": 80, "rerank": true, "rewrite": false, "blend": 0.5},
+    {"name": "pool80_blend65", "stage": "advanced", "pool_size": 80, "rerank": true, "rewrite": false, "blend": 0.65},
+    {"name": "pool80_blend70", "stage": "advanced", "pool_size": 80, "rerank": true, "rewrite": false, "blend": 0.7},
+    {"name": "pool80_rewrite50", "stage": "advanced", "pool_size": 80, "rerank": true, "rewrite": true, "blend": 0.5},
+    {"name": "pool80_rewrite70", "stage": "advanced", "pool_size": 80, "rerank": true, "rewrite": true, "blend": 0.7}
+  ]
+}

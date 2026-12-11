@@ -1,0 +1,19 @@
+{
+  "seed": 20261020,
+  "embedding_dimensions": 1024,
+  "embedding_batch_size": 10,
+  "embedding_workers": 4,
+  "retrieval_top_k": 30,
+  "context_top_k": 8,
+  "generation_max_tokens": 700,
+  "generation_workers": 3,
+  "candidates": [
+    {"name": "raw_800_bm25", "clean": false, "chunk_chars": 800, "overlap": 120, "method": "bm25", "k1": 1.5, "b": 0.75, "scope": false},
+    {"name": "clean_800_bm25", "clean": true, "chunk_chars": 800, "overlap": 120, "method": "bm25", "k1": 1.5, "b": 0.75, "scope": false},
+    {"name": "clean_800_tuned_bm25", "clean": true, "chunk_chars": 800, "overlap": 120, "method": "bm25", "k1": 1.2, "b": 0.35, "scope": false},
+    {"name": "clean_1200_bm25", "clean": true, "chunk_chars": 1200, "overlap": 160, "method": "bm25", "k1": 1.2, "b": 0.35, "scope": false},
+    {"name": "clean_800_dense", "clean": true, "chunk_chars": 800, "overlap": 120, "method": "dense", "k1": 1.2, "b": 0.35, "scope": false},
+    {"name": "clean_800_hybrid", "clean": true, "chunk_chars": 800, "overlap": 120, "method": "hybrid", "k1": 1.2, "b": 0.35, "scope": false},
+    {"name": "clean_800_scoped", "clean": true, "chunk_chars": 800, "overlap": 120, "method": "hybrid", "k1": 1.2, "b": 0.35, "scope": true}
+  ]
+}

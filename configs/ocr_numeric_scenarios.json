@@ -1,0 +1,12 @@
+[
+  {"id":"q3-revenue","question":"TCL科技：2021年第三季度营业收入是多少？以人民币元作答。","page":10,"value":"46629888432"},
+  {"id":"q4-revenue","question":"TCL科技：2021年第四季度营业收入是多少？以人民币元作答。","page":10,"value":"42612024433"},
+  {"id":"disposal-loss","question":"TCL科技：2021年非流动资产处置损益是多少？请保留正负号，以人民币元作答。","page":10,"value":"-184525551"},
+  {"id":"second-half-revenue","question":"TCL科技：2021年第三季度与第四季度营业收入合计多少？以人民币元作答。","page":10,"value":"89241912865"},
+  {"id":"associate-impairment","question":"TCL科技：2021年末长期股权投资中，联营公司的减值准备是多少？以人民币元作答。","page":180,"value":"1624000"},
+  {"id":"joint-venture-net","question":"TCL科技：2021年末长期股权投资中，合营公司的账面价值是多少？以人民币元作答。","page":180,"value":"555257000"},
+  {"id":"previous-loans","question":"TCL科技：2021年年报列示的上年末发放贷款和垫款余额是多少？以人民币元作答。","page":180,"value":"981876000"},
+  {"id":"current-loans-blank","question":"TCL科技：2021年末发放贷款和垫款的余额是多少？请按原表列示，以人民币元作答；横线或未识别空位不能补为零。","page":180,"abstain":true},
+  {"id":"lease-net","question":"TCL科技：2021年末长期应收款中融资租赁的账面价值是多少？以人民币元作答。","page":180,"value":"651118000"},
+  {"id":"trust-closing-blank","question":"TCL科技：2021年末其他债权投资中信托计划的期末余额是多少？以人民币元作答；横线或未识别空位不能补为零。","page":180,"abstain":true}
+]

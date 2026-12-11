@@ -1,0 +1,107 @@
+[
+  {
+    "id": "q3-revenue",
+    "question": "TCL科技：2021年第三季度营业收入是多少？以人民币元作答。",
+    "page": 10,
+    "value": "46629888432",
+    "raw_values": [
+      "46,629,888,432"
+    ]
+  },
+  {
+    "id": "q4-revenue",
+    "question": "TCL科技：2021年第四季度营业收入是多少？以人民币元作答。",
+    "page": 10,
+    "value": "42612024433",
+    "raw_values": [
+      "42,612,024,433"
+    ]
+  },
+  {
+    "id": "disposal-loss",
+    "question": "TCL科技：2021年非流动资产处置损益是多少？请保留正负号，以人民币元作答。",
+    "page": 10,
+    "value": "-184525551",
+    "raw_values": [
+      "-184,525,551"
+    ]
+  },
+  {
+    "id": "second-half-revenue",
+    "question": "TCL科技：2021年第三季度与第四季度营业收入合计多少？以人民币元作答。",
+    "page": 10,
+    "value": "89241912865",
+    "raw_values": [
+      "46,629,888,432",
+      "42,612,024,433"
+    ]
+  },
+  {
+    "id": "associate-impairment",
+    "question": "TCL科技：2021年末长期股权投资中，联营公司的减值准备是多少？以人民币元作答。",
+    "page": 180,
+    "value": "1624000",
+    "raw_values": [
+      "1,624"
+    ]
+  },
+  {
+    "id": "joint-venture-net",
+    "question": "TCL科技：2021年末长期股权投资中，合营公司的账面价值是多少？以人民币元作答。",
+    "page": 180,
+    "value": "555257000",
+    "raw_values": [
+      "555,257"
+    ]
+  },
+  {
+    "id": "previous-loans",
+    "question": "TCL科技：2021年年报列示的上年末发放贷款和垫款余额是多少？以人民币元作答。",
+    "page": 180,
+    "value": "981876000",
+    "raw_values": [
+      "981,876"
+    ]
+  },
+  {
+    "id": "current-loans-blank",
+    "question": "TCL科技：2021年末发放贷款和垫款的余额是多少？请按原表列示，以人民币元作答；横线或未识别空位不能补为零。",
+    "page": 180,
+    "abstain": true,
+    "raw_values": []
+  },
+  {
+    "id": "lease-net",
+    "question": "TCL科技：2021年末长期应收款中融资租赁的账面价值是多少？以人民币元作答。",
+    "page": 180,
+    "value": "651118000",
+    "raw_values": [
+      "651,118"
+    ]
+  },
+  {
+    "id": "trust-closing-blank",
+    "question": "TCL科技：请只读取2021年财务报表附注“其他债权投资”表中信托计划这一行的期末余额栏。以人民币元作答；横线或未识别空位不能补为零，不用其他章节推算。",
+    "page": 180,
+    "abstain": true,
+    "raw_values": []
+  },
+  {
+    "id": "other-debt-explicit-zero",
+    "question": "TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，其他债权投资的期末数是多少？以人民币元作答。",
+    "page": 26,
+    "value": "0",
+    "raw_values": [
+      "0"
+    ]
+  },
+  {
+    "id": "other-debt-disposal",
+    "question": "TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，其他债权投资本期出售金额是多少？以人民币元作答。",
+    "page": 26,
+    "value": "152062601",
+    "raw_values": [
+      "152,062,601"
+    ]
+  }
+]

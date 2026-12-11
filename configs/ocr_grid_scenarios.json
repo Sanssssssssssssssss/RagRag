@@ -1,0 +1,10 @@
+[
+  {"id":"trading-assets-purchases","question":"TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，交易性金融资产（不含衍生金融资产）的本期购买金额是多少？以人民币元作答。","page":26,"value":"31086333926","raw_values":["31,086,333,926"]},
+  {"id":"trading-assets-disposal","question":"TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，交易性金融资产（不含衍生金融资产）的本期出售金额是多少？以人民币元作答。","page":26,"value":"29292000403","raw_values":["29,292,000,403"]},
+  {"id":"financial-assets-subtotal-disposal","question":"TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，“金融资产小计”的本期出售金额是多少？以人民币元作答。","page":26,"value":"29663320221","raw_values":["29,663,320,221"]},
+  {"id":"financial-assets-subtotal-other-change","question":"TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，“金融资产小计”的其他变动是多少？以人民币元作答。","page":26,"value":"40895090","raw_values":["40,895,090"]},
+  {"id":"financial-assets-subtotal-closing","question":"TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，“金融资产小计”的期末数是多少？以人民币元作答。","page":26,"value":"13521180538","raw_values":["13,521,180,538"]},
+  {"id":"other-debt-explicit-zero","question":"TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，其他债权投资的期末数是多少？以人民币元作答。","page":26,"value":"0","raw_values":["0"]},
+  {"id":"other-debt-disposal","question":"TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，其他债权投资本期出售金额是多少？以人民币元作答。","page":26,"value":"152062601","raw_values":["152,062,601"]},
+  {"id":"assets-subtotal-opening","question":"TCL科技：2021年经营情况分析中“以公允价值计量的资产和负债”表，“金融资产小计”的期初数是多少？以人民币元作答。","page":26,"value":"12471701098","raw_values":["12,471,701,098"]}
+]

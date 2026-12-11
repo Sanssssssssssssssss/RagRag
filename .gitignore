@@ -1,0 +1,15 @@
+.venv/
+.venv-ocr/
+.cache/
+.env
+.env.local
+vendor/
+data/raw/
+data/prepared/
+data/indexes/
+runs/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/

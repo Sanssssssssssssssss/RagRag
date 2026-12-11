@@ -1,0 +1,20 @@
+[
+  {
+    "id": "supplier-requested-legal-name",
+    "report_id": "000617-2021",
+    "question": "中油资本2021年年报所列第二大供应商的具体法定名称是什么？如果原文没有披露具体名称，请明确拒答，不能猜测。",
+    "gold_pages": ["000617-2021:21"],
+    "required_groups": [["未披露", "未列出", "未给出", "没有披露", "未明确", "未提供"], ["第二"]],
+    "expected_abstain": true,
+    "raw_values": []
+  },
+  {
+    "id": "supplier-disclosure-status",
+    "report_id": "000617-2021",
+    "question": "中油资本2021年年报是否披露了第二大供应商的具体法定名称？只核对是否披露，不要求你补出未披露的名字。",
+    "gold_pages": ["000617-2021:21"],
+    "required_groups": [["未披露", "未列出", "未给出", "没有披露", "未明确", "未提供"], ["第二"]],
+    "expected_abstain": false,
+    "raw_values": []
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "formal_complete_process": {
+    "planned_requests": 25463,
+    "recorded_requests": 25463,
+    "completed_records": 21251,
+    "measured_retrieval_invocations": 21251,
+    "resource_stop_canceled": 0,
+    "excluded_warmup_invocations": 45
+  },
+  "earlier_capacity_attempt": {
+    "planned_requests": 768,
+    "recorded_requests": 768,
+    "completed_records": 525,
+    "measured_retrieval_invocations": 525,
+    "resource_stop_canceled": 243,
+    "excluded_warmup_invocations": 7,
+    "original_committed_plan_requests": 7631,
+    "started_scenario_plan_requests": 768,
+    "unstarted_plan_requests": 6863,
+    "planned_requests_field_boundary": "planned_requests here sums started scenarios only; original_committed_plan_requests includes the eight scenarios never launched."
+  },
+  "smoke_only": {
+    "planned_requests": 200,
+    "recorded_requests": 200,
+    "completed_records": 192,
+    "measured_retrieval_invocations": 192,
+    "resource_stop_canceled": 0,
+    "excluded_warmup_invocations": 8
+  },
+  "input_real_invocations": 1472,
+  "input_phases": {
+    "reference": 32,
+    "matrix": 1120,
+    "soak_repeated": 160,
+    "soak_unique": 160
+  },
+  "formal_complete_total_invocations_including_input_references": 22723,
+  "formal_and_capacity_attempt_invocations_including_input_references": 23248,
+  "formal_and_capacity_attempt_process_warmups": 52,
+  "all_experiments_actual_invocations_excluding_process_warmups": 23440,
+  "all_experiments_process_warmups": 60,
+  "arrivals": {
+    "planned": 18600,
+    "recorded": 18600,
+    "outcomes": {
+      "completed": 14388,
+      "rejected_queue_full": 4172,
+      "expired_in_queue": 40
+    },
+    "completed_late": 237,
+    "completed_on_time": 14151,
+    "not_executed": 4212,
+    "full_quality_violations": {
+      "error": 0,
+      "wrong_report": 0
+    },
+    "network_attempts": 0
+  },
+  "process_quality_violations_all_including_smoke": {
+    "errors": 0,
+    "wrong_reports": 0,
+    "ranking_mismatches": 0,
+    "scope_mismatches": 0,
+    "recall_declines": 0
+  },
+  "input_execution_errors": 0,
+  "input_wrong_reports": 0,
+  "input_unsafe_scope": 0,
+  "full_rank_hash_recomputed_completed_records": 21871,
+  "frozen_runtimes_verified": 8,
+  "api_usage_sha256": "75bce698242253a8bf55eda4ed14a1fdc7f9645de4c8541eaf2f9437d290abef",
+  "completed_audit": {
+    "checks": 418635,
+    "issues": 0,
+    "status": "passed"
+  },
+  "all_audit": {
+    "checks": 442834,
+    "issues": 10,
+    "status": "issues_found",
+    "issue_boundary": "10 issues are the retained capacity resource stop, eight unexecuted scenarios, and 3 of 11 scenario summaries."
+  },
+  "boundary": "Process invocation counts require completed records with service_seconds; resource_stop, queue rejection and expiry are excluded. Process warmups are counted separately. Input calls include 32 short references, separately identified. Input v1 has 160 known literal-normalization measurement false alarms; constraint v2 result is separate and has zero losses. No external APIs or model judging.",
+  "non_smoke_process_status_counts": {
+    "ok": 20551,
+    "explicit_company_and_year_required": 1225
+  },
+  "input_status_counts": {
+    "ok": 1152,
+    "explicit_company_and_year_required": 320
+  },
+  "call_semantics": "Actual invocations count ArchiveRetriever.search calls, including scope checks that return clarification without loading/searching report pages. They are not all document-index searches."
+}

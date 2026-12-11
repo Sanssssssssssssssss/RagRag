@@ -1,0 +1,62 @@
+{
+  "production_src_files_checked": 38,
+  "production_src_changed_since_first_smoke": [],
+  "doc_links_checked": 78,
+  "pytest": "292 passed in 7.76s",
+  "pytest_log_sha256": "62eec85d4bf315003f73675739a984c18fa6d891fc3927aee12a78cd89d4f2e6",
+  "ruff": "passed src tests and three new experiment/audit scripts",
+  "completed_experiment_audit_status": "passed",
+  "completed_experiment_audit_checks": 418635,
+  "known_incomplete_experiment": "capacity: 4-worker resource stop; 8 remaining original scenarios not executed there; continued under a new plan",
+  "api_usage_sha256": "75bce698242253a8bf55eda4ed14a1fdc7f9645de4c8541eaf2f9437d290abef",
+  "api_usage_unchanged": true,
+  "usage": {
+    "experiments": {
+      "smoke": {
+        "search_calls": 97,
+        "excluded_warmup_calls": 4
+      },
+      "smoke-v2": {
+        "search_calls": 95,
+        "excluded_warmup_calls": 4
+      },
+      "capacity": {
+        "search_calls": 525,
+        "excluded_warmup_calls": 7
+      },
+      "capacity-continuation": {
+        "search_calls": 6351,
+        "excluded_warmup_calls": 13
+      },
+      "cache-transfer": {
+        "search_calls": 512,
+        "excluded_warmup_calls": 2
+      },
+      "arrivals": {
+        "search_calls": 14388,
+        "excluded_warmup_calls": 30
+      },
+      "input-v1": {
+        "search_calls": 1296,
+        "excluded_warmup_calls": 0
+      },
+      "input-constraints-v2": {
+        "search_calls": 176,
+        "excluded_warmup_calls": 0
+      }
+    },
+    "total_search_calls_including_smokes_and_warmups": 23500,
+    "formal_search_calls_excluding_smokes_and_warmups": 23248,
+    "all_warmup_calls": 60,
+    "smoke_search_calls": 192,
+    "network_attempts": 0,
+    "api_ledger_sha256": "75bce698242253a8bf55eda4ed14a1fdc7f9645de4c8541eaf2f9437d290abef",
+    "boundary": "ArchiveRetriever.search invocations include safe empty clarification results, not only nonempty retrieval. Rejected/expired/canceled requests are excluded. No model or external API calls."
+  },
+  "remaining_boundaries": [
+    "Offline lexical retrieval and scope clarification; no HTTP or answer generation",
+    "Repeated exposed development questions, no independent unseen answer accuracy",
+    "32k unmarked noise remains failed; per-share query can trigger conservative view protection",
+    "4-worker capacity not validated; global token cache not tested to its limit"
+  ]
+}
